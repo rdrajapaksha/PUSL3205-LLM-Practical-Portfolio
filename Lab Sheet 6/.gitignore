@@ -1,0 +1,10 @@
+.env
+credentials.json
+token*.json
+*.sqlite3
+storage/
+workspace/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

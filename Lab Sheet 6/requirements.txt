@@ -1,0 +1,23 @@
+# Core local agent packages
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-ollama>=1.0,<2.0
+
+# Local RAG packages
+langchain-chroma>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+chromadb>=1.0,<2.0
+pypdf>=5.0
+
+# Desktop automation and system details
+pyautogui>=0.9.54
+pygetwindow>=0.0.9; platform_system == "Windows"
+psutil>=6.0
+
+# Google Workspace APIs
+google-api-python-client>=2.0
+google-auth-httplib2>=0.2
+google-auth-oauthlib>=1.2
+
+# Environment configuration
+python-dotenv>=1.0
