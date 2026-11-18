@@ -1,0 +1,7 @@
+Original Sentence,Cleaned Sentence,Predicted Sentiment
+I absolutely love this product. It is amazing!,i absolutely love this product it is amazing,Positive
+The food was terrible and the service was very poor.,the food was terrible and the service was very poor,Negative
+The quality is excellent and delivery was very fast.,the quality is excellent and delivery was very fast,Positive
+I am disappointed with this product.,i am disappointed with this product,Negative
+The movie was fantastic and I really enjoyed it.,the movie was fantastic and i really enjoyed it,Positive
+The restaurant was dirty and the staff were unfriendly.,the restaurant was dirty and the staff were unfriendly,Positive
