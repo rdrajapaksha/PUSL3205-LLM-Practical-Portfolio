@@ -1,0 +1,12 @@
+{
+  "experiment": "more_epochs",
+  "changed_setting": "epochs=6",
+  "n_layer": 3,
+  "n_head": 4,
+  "epochs": 6,
+  "trainable_parameters": 621824,
+  "final_train_loss": 2.592528,
+  "final_validation_loss": 2.540536,
+  "validation_perplexity": 12.686468,
+  "generated_sample": "Once upon a time want. s:hit t ptIrimucil id o inayir t thed to fla'Hok t athalay thved teleand he saled teuif g. hice t se tand ce t ar thy wouthio te t, tet asple a'w t. fe t"
+}

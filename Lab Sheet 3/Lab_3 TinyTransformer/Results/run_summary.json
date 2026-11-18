@@ -1,0 +1,33 @@
+{
+  "project": "Developing a Tiny Transformer Language Model",
+  "dataset": "roneneldan/TinyStories",
+  "configuration": {
+    "dataset_name": "roneneldan/TinyStories",
+    "train_samples": 1500,
+    "validation_samples": 200,
+    "block_size": 128,
+    "batch_size": 64,
+    "epochs": 5,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.1,
+    "gradient_clip": 1.0,
+    "seed": 42,
+    "max_train_batches_per_epoch": null,
+    "max_validation_batches": null,
+    "generation_max_new_tokens": 400,
+    "generation_temperature": 0.8,
+    "generation_top_k": 40,
+    "experiment_epochs": 2,
+    "experiment_max_batches": 12
+  },
+  "final_training_loss": 1.867107,
+  "final_validation_loss": 1.611362,
+  "validation_perplexity": 5.009629,
+  "model_parameters": 621824,
+  "best_checkpoint": "model/best_model.pt",
+  "last_checkpoint": "model/last_model.pt"
+}

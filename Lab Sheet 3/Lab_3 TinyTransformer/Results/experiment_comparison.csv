@@ -1,0 +1,5 @@
+experiment,changed_setting,n_layer,n_head,epochs,trainable_parameters,final_train_loss,final_validation_loss,validation_perplexity,generated_sample
+baseline,default configuration,3,4,5,621824,1.867107,1.611362,5.009629,"Once upon a time was the go dark. The but the fel to gay. They said fod said, ""Wha love bear troou. She for said, She the boe gard and the the his beck. He bont ther dlheaver a"
+fewer_layers,n_layer=2,2,4,5,423552,2.685991,2.615181,13.669685,"Once upon a timent  Pily llad  th hou was ooetlosacilob™ s dd thed slltoavt gnue s. stale s pohe s sd thre anre aMoriwarin nd, s lis te shuvenhee a  J t hed l te thellnd ibbo d"
+fewer_attention_heads,n_head=2,3,2,5,621824,2.677915,2.606351,13.549519,Once upon a time anIvaand. w huan tbthetwanle e t tors toww tan o chahThud zideiled g gpy le a y nr hedal in ot aw wheay her e ag s s tthe oovandy nd orl . arotothin Thes coy t
+more_epochs,epochs=6,3,4,6,621824,2.592528,2.540536,12.686468,"Once upon a time want. s:hit t ptIrimucil id o inayir t thed to fla'Hok t athalay thved teleand he saled teuif g. hice t se tand ce t ar thy wouthio te t, tet asple a'w t. fe t"

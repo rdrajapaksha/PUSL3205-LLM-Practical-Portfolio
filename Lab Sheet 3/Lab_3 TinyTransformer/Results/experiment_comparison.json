@@ -1,0 +1,50 @@
+[
+  {
+    "experiment": "baseline",
+    "changed_setting": "default configuration",
+    "n_layer": 3,
+    "n_head": 4,
+    "epochs": 5,
+    "trainable_parameters": 621824,
+    "final_train_loss": 1.867107,
+    "final_validation_loss": 1.611362,
+    "validation_perplexity": 5.009629,
+    "generated_sample": "Once upon a time was the go dark. The but the fel to gay. They said fod said, \"Wha love bear troou. She for said, She the boe gard and the the his beck. He bont ther dlheaver a"
+  },
+  {
+    "experiment": "fewer_layers",
+    "changed_setting": "n_layer=2",
+    "n_layer": 2,
+    "n_head": 4,
+    "epochs": 5,
+    "trainable_parameters": 423552,
+    "final_train_loss": 2.685991,
+    "final_validation_loss": 2.615181,
+    "validation_perplexity": 13.669685,
+    "generated_sample": "Once upon a timent  Pily llad  th hou was ooetlosacilob™ s dd thed slltoavt gnue s. stale s pohe s sd thre anre aMoriwarin nd, s lis te shuvenhee a  J t hed l te thellnd ibbo d"
+  },
+  {
+    "experiment": "fewer_attention_heads",
+    "changed_setting": "n_head=2",
+    "n_layer": 3,
+    "n_head": 2,
+    "epochs": 5,
+    "trainable_parameters": 621824,
+    "final_train_loss": 2.677915,
+    "final_validation_loss": 2.606351,
+    "validation_perplexity": 13.549519,
+    "generated_sample": "Once upon a time anIvaand. w huan tbthetwanle e t tors toww tan o chahThud zideiled g gpy le a y nr hedal in ot aw wheay her e ag s s tthe oovandy nd orl . arotothin Thes coy t"
+  },
+  {
+    "experiment": "more_epochs",
+    "changed_setting": "epochs=6",
+    "n_layer": 3,
+    "n_head": 4,
+    "epochs": 6,
+    "trainable_parameters": 621824,
+    "final_train_loss": 2.592528,
+    "final_validation_loss": 2.540536,
+    "validation_perplexity": 12.686468,
+    "generated_sample": "Once upon a time want. s:hit t ptIrimucil id o inayir t thed to fla'Hok t athalay thved teleand he saled teuif g. hice t se tand ce t ar thy wouthio te t, tet asple a'w t. fe t"
+  }
+]

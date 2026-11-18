@@ -1,0 +1,12 @@
+{
+  "experiment": "fewer_layers",
+  "changed_setting": "n_layer=2",
+  "n_layer": 2,
+  "n_head": 4,
+  "epochs": 5,
+  "trainable_parameters": 423552,
+  "final_train_loss": 2.685991,
+  "final_validation_loss": 2.615181,
+  "validation_perplexity": 13.669685,
+  "generated_sample": "Once upon a timent  Pily llad  th hou was ooetlosacilob™ s dd thed slltoavt gnue s. stale s pohe s sd thre anre aMoriwarin nd, s lis te shuvenhee a  J t hed l te thellnd ibbo d"
+}

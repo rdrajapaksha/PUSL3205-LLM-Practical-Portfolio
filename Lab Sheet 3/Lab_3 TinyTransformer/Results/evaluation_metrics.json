@@ -1,0 +1,12 @@
+{
+  "validation_cross_entropy_loss": 1.611362,
+  "validation_perplexity": 5.009629,
+  "interpretation": "Lower validation loss and perplexity indicate better next-token prediction on the validation subset.",
+  "dataset": "roneneldan/TinyStories",
+  "train_stories": 1500,
+  "validation_stories": 200,
+  "vocabulary_size": 81,
+  "trainable_parameters": 621824,
+  "device": "cpu",
+  "epochs_completed": 5
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "train_stories_loaded": 1500,
+  "validation_stories_loaded": 200,
+  "train_total_characters": 1300954,
+  "train_average_story_length_characters": 867.3,
+  "train_median_story_length_characters": 775.5,
+  "train_min_story_length_characters": 274,
+  "train_max_story_length_characters": 4123,
+  "validation_total_characters": 155196,
+  "text_field": "text",
+  "tokenization": "character-level with PAD, UNK, BOS and EOS special tokens"
+}

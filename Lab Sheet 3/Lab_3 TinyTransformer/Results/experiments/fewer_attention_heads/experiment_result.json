@@ -1,0 +1,12 @@
+{
+  "experiment": "fewer_attention_heads",
+  "changed_setting": "n_head=2",
+  "n_layer": 3,
+  "n_head": 2,
+  "epochs": 5,
+  "trainable_parameters": 621824,
+  "final_train_loss": 2.677915,
+  "final_validation_loss": 2.606351,
+  "validation_perplexity": 13.549519,
+  "generated_sample": "Once upon a time anIvaand. w huan tbthetwanle e t tors toww tan o chahThud zideiled g gpy le a y nr hedal in ot aw wheay her e ag s s tthe oovandy nd orl . arotothin Thes coy t"
+}
