@@ -1,8 +1,8 @@
 # Lab 02 – LLMs in Everyday Life: FocusMate
 
-**Module:** PUSL3205 – Large Language Models and Generative AI  
-**Student Name:** Senarathge Senarath  
-**Student ID:** 10965304  
+**Student Name:** Ravindu Rajapaksha  
+**Student ID:** 10965292  
+**Module:** PUSL3205 – Large Language Models and Generative AI 
 **Laboratory:** 02  
 **Group:** Group 02 – The Distracted Student  
 **Date:** 3 October 2026

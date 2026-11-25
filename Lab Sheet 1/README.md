@@ -2,7 +2,9 @@
 
 ## PUSL3205 – Large Language Models and Generative AI
 
-**Module:** PUSL3205 – Large Language Models and Generative AI  
+**Student Name:** Ravindu Rajapaksha  
+**Student ID:** 10965292  
+**Module:** PUSL3205 – Large Language Models and Generative AI
 **Academic Year:** 2026/2027  
 **Laboratory Number:** Lab 01  
 **Laboratory Topic:** Sentiment Analysis Using Traditional Machine Learning  

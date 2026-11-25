@@ -1,4 +1,8 @@
-# PUSL 3205 Lab Sheet 3 — Developing a Tiny Transformer Language Model
+**Student Name:** Ravindu Rajapaksha  
+**Student ID:** 10965292  
+**Module:** PUSL3205 – Large Language Models and Generative AI
+
+# PUSL 3205 Lab Sheet 3 
 
 This project is a complete Python implementation of the supplied lab sheet. It loads a small subset of **`roneneldan/TinyStories`** from Hugging Face, explores the stories, builds a character-level next-token dataset, trains a decoder-only Transformer language model, evaluates it, generates stories, and saves the model and results.
 

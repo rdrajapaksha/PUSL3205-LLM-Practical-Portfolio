@@ -1,3 +1,7 @@
+**Student Name:** Ravindu Rajapaksha  
+**Student ID:** 10965292  
+**Module:** PUSL3205 – Large Language Models and Generative AI
+
 # PUSL 3205 - Lab Sheet 6
 ## Building a Tool-Using AI Agent with Ollama
 
