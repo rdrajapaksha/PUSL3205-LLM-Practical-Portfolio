@@ -1,8 +1,11 @@
 **Student Name:** Ravindu Rajapaksha  
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
+<<<<<<< HEAD
 
 PUSL 3205 – Large Language Models and Generative AI
+=======
+>>>>>>> 330eaa2 (Update ReadMe Files)
 
 Practical Laboratory Exercises
 
@@ -643,55 +646,6 @@ Output
 
 The AI Agent can retrieve calendar events and create new calendar entries using natural-language requests. The lab demonstrates the configuration and execution of both calendar operations.
 
-Part E – Workflow Automation Using n8n
-
-Description
-
-This section explores visual workflow automation using n8n and Docker. The objective is to connect a locally hosted LLM with an AI Agent, memory, and external services through a visual workflow.
-
-Ollama is used to provide the local language model, while n8n manages the workflow execution and integration of different components.
-
-Tasks Implemented
-
-* Installed Docker Desktop.
-* Created an n8n Docker volume.
-* Started the n8n container.
-* Accessed the local n8n interface.
-* Created a new workflow.
-* Configured an AI Agent node.
-* Integrated the Ollama Chat Model.
-* Configured the local Ollama connection.
-* Added Simple Memory.
-* Integrated Google Calendar tools.
-* Configured AI Agent system instructions.
-* Connected the workflow components.
-* Tested the completed workflow.
-
-Main Workflow Components
-
-* Chat Message Trigger.
-* AI Agent.
-* Ollama Chat Model.
-* Simple Memory.
-* Get Many Events in Google Calendar.
-* Create Event in Google Calendar.
-
-Output
-
-A visual AI Agent workflow that allows users to communicate with a locally hosted LLM through a chat interface. The agent can maintain conversation context, retrieve Google Calendar events, and create new calendar events through connected workflow tools.
-
-Learning Outcomes
-
-* Understanding AI Agent architecture.
-* Implementing tool calling and tool execution.
-* Integrating multiple external tools.
-* Developing persistent memory using SQLite.
-* Combining RAG with AI Agents.
-* Integrating Google Calendar using OAuth.
-* Understanding workflow automation with n8n.
-* Connecting locally hosted LLMs with external services.
-* Developing practical AI automation applications.
-
 ⸻
 
 Additional Exercise – Intelligent University Assistant
@@ -857,6 +811,7 @@ These practical laboratory exercises provide hands-on experience in developing A
 
 The exercises demonstrate how language models can be trained, fine-tuned, connected to external knowledge sources, and integrated with tools to perform real-world tasks.
 
+<<<<<<< HEAD
 By exploring Transformer models, LLM fine-tuning, Retrieval-Augmented Generation, AI Agent development, persistent memory, API integration, and workflow automation, these practical sessions provide a strong foundation for understanding and developing modern LLM-based applications.
 
 Module: PUSL 3205 – Large Language Models and Generative AI
@@ -866,3 +821,6 @@ Repository: Practical Laboratory Exercises
 Programming Language: Python
 
 Main Focus Areas: NLP, Machine Learning, Deep Learning, LLMs, RAG, AI Agents, and Workflow Automation.
+=======
+By exploring Transformer models, LLM fine-tuning, Retrieval-Augmented Generation, AI Agent development, persistent memory, API integration, and workflow automation, these practical sessions provide a strong foundation for understanding and developing modern LLM-based applications.
+>>>>>>> 330eaa2 (Update ReadMe Files)
