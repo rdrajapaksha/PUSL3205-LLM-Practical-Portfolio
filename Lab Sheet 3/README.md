@@ -228,4 +228,3 @@ Use the real files generated in `Results/` to document your own run. A suitable 
 - The saved model checkpoint and how it can be loaded for later generation.
 - The performance mechanisms listed above.
 
-**Academic integrity:** run the code on your own machine and use the measured values saved in your own `Results/` folder. Do not report invented results or claim the training succeeded unless the run completed successfully.
