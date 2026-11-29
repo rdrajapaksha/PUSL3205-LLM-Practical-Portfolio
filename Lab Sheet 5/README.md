@@ -410,4 +410,3 @@ User Question -> Question Embedding
          Results.txt
 ```
 
-**Note:** The group activity on pages 5–6 of the lab sheet asks groups to investigate more advanced RAG architectures. This project implements the main multiple-PDF upload task. It does not claim to implement BM25 hybrid retrieval, reranking, hierarchical RAG, corrective RAG, knowledge graphs, or multilingual RAG.
