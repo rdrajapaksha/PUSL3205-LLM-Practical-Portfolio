@@ -4,27 +4,6 @@
 
 # Lab 04 -- Fine-Tuning an LLM using LoRA
 
-## Module and Student Information
-
-  -----------------------------------------------------------------------
-  Item                                Details
-  ----------------------------------- -----------------------------------
-  **Module**                          PUSL3205 -- Large Language Models
-                                      and Generative AI
-
-  **Student Name**                    Senarathge Senarath
-
-  **Student ID**                      10965304
-
-  **Laboratory**                      04 -- Fine-Tuning an LLM using
-                                      LoRA/QLoRA
-
-  **Date**                            17/10/2026
-
-  **Domain**                          Fictional computer-shop customer
-                                      support -- TechZone Computers
-  -----------------------------------------------------------------------
-
 ------------------------------------------------------------------------
 
 ## 1. Laboratory Session
