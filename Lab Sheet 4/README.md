@@ -2,30 +2,7 @@
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
 
-# Lab 04 -- Fine-Tuning an LLM using LoRA
-
-## Module and Student Information
-
-  -----------------------------------------------------------------------
-  Item                                Details
-  ----------------------------------- -----------------------------------
-  **Module**                          PUSL3205 -- Large Language Models
-                                      and Generative AI
-
-  **Student Name**                    Senarathge Senarath
-
-  **Student ID**                      10965304
-
-  **Laboratory**                      04 -- Fine-Tuning an LLM using
-                                      LoRA/QLoRA
-
-  **Date**                            17/10/2026
-
-  **Domain**                          Fictional computer-shop customer
-                                      support -- TechZone Computers
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
+# Lab 04 -- Fine-Tuning an LLM using LoRA-
 
 ## 1. Laboratory Session
 
@@ -103,9 +80,9 @@ training operations.
 
 **Evidence:**
 
-![Environment and GPU verification](screenshots/01_environment_gpu_verification.png)
+![Environment and GPU verification](screenshots/01.png)
 
-![Library installation and verification](screenshots/02_library_installation.png)
+![Library installation and verification](screenshots/02.png)
 
 ## 4. Tasks and Implementation
 
@@ -144,9 +121,9 @@ original and fine-tuned models. They were not used as training examples.
 
 **Evidence:**
 
-![Dataset creation and validation](screenshots/03_dataset_creation_validation.png)
+![Dataset creation and validation](screenshots/03.png)
 
-![Dataset categories and split](screenshots/04_dataset_categories_and_split.png)
+![Dataset categories and split](screenshots/04.png)
 
 ### 4.2 Pretrained model selection
 
@@ -167,7 +144,7 @@ compute capability 7.5 and does not support BF16 in this setup.
 
 **Evidence:**
 
-![Base model architecture](screenshots/05_base_model_architectur.png)
+![Base model architecture](screenshots/05.png)
 
 ### 4.3 Original model baseline
 
@@ -182,7 +159,7 @@ This baseline provides a point of comparison for the fine-tuned model.
 
 **Evidence:**
 
-![Original model baseline responses](screenshots/06_original_model_baseline.png)
+![Original model baseline responses](screenshots/06.png)
 
 ### 4.4 LoRA configuration using PEFT
 
@@ -236,9 +213,8 @@ memory-constrained environments.
 
 **Evidence:**
 
-![LoRA configuration](screenshots/07_lora_configuration.png)
+![LoRA configuration](screenshots/07.png)
 
-![Trainable parameter analysis](screenshots/08_trainable_parameter_analysis.png)
 
 ### 4.5 Supervised fine-tuning with TRL
 
@@ -283,13 +259,7 @@ trends indicate that the training process learned from the training data
 during this run; they do not, by themselves, establish that the model
 will answer every unseen question correctly.
 
-**Evidence:**
 
-![SFT training configuration](screenshots/09a_sft_training_configuration.png)
-
-![SFT training results](screenshots/09b_sft_training_results.png)
-
-![Training and validation loss graph](screenshots/10_training_validation_loss.png)
 
 ### 4.6 Saving the fine-tuned adapter
 
@@ -344,9 +314,7 @@ The comparison therefore shows a mixed result: the fine-tuned model
 produced more domain-related wording, but it did not consistently learn
 the factual details of the fictional business.
 
-**Evidence:**
 
-![Original versus fine-tuned model comparison](screenshots/11_original_vs_finetuned_comparison.png)
 
 ### 5.2 Quantitative evaluation
 
@@ -373,9 +341,6 @@ The metric results should be interpreted cautiously because the test set
 contains only five examples. Each response has a substantial effect on
 the aggregate score.
 
-**Evidence:**
-
-![Quantitative evaluation](screenshots/12_quantitative_evaluation.png)
 
 ### 5.3 Manual evaluation
 
@@ -418,9 +383,6 @@ The notebook's manual review recorded the following judgements:
 The manual evaluation is important because the automatic metrics do not
 establish whether the generated answer follows the business policy.
 
-**Evidence:**
-
-![Manual evaluation and limitations](screenshots/13_manual_evaluation_and_limitations.png)
 
 ## 6. Observations, Challenges and Limitations
 

@@ -2,10 +2,6 @@
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
 
-# PUSL 3205 - Lab Sheet 6
-## Building a Tool-Using AI Agent with Ollama
-
-This project follows the order of the 12-page lab sheet. Each Python practical is in a separate file. Code comments and prompts are written in English.
 
 ## Project contents
 
@@ -193,25 +189,6 @@ Run:
 
 Choose option 1 to list today's events or option 2 to create an event. Event creation requires typing `YES` in the terminal. The OAuth token is saved locally as `token_calendar.json`.
 
-### Part E - n8n
-
-1. Install and start Docker Desktop.
-2. In PowerShell, run:
-
-```powershell
-.\n8n\start_n8n.ps1
-```
-
-3. Open `http://localhost:5678/` and create the n8n owner account.
-4. Import `n8n/workflow_01_local_ollama_agent.json`.
-5. Configure Ollama credentials and select `llama3.2:3b`.
-6. Follow `n8n/N8N_SETUP.md` to connect Google Calendar and build the final Google Workspace workflow.
-
-To stop n8n without deleting its saved data:
-
-```powershell
-.\n8n\stop_n8n.ps1
-```
 
 ### Final Exercise - Intelligent University Assistant
 
@@ -266,26 +243,4 @@ Run `ollama pull nomic-embed-text` and check `OLLAMA_EMBEDDING_MODEL` in `.env`.
 
 Check the correct Google Cloud project, enable the API, configure OAuth consent, add your account as a test user when the app is in Testing mode, and authorize again. If scopes changed, delete the relevant local token JSON and rerun the script to authorize again.
 
-**Google Sheet cannot be found**
 
-Check `GOOGLE_SHEET_ID`, tab name, and range. Make sure the authorized Google account can access the spreadsheet.
-
-**Docker cannot connect**
-
-Start Docker Desktop and wait until its engine is ready. n8n uses `host.docker.internal` to reach Ollama running on Windows.
-
-## 7. Important notes
-
-- Never put Google credentials, OAuth token files, passwords or private student records in the ZIP or submit them publicly.
-- `credentials.json`, `.env`, token files, SQLite data and the Chroma database are excluded from the ZIP through `.gitignore`.
-- The code is a practical teaching implementation. Google credentials, actual university source documents, OAuth consent and external account permissions must be configured on your computer.
-- The n8n JSON is a starter workflow for the local Ollama AI Agent with memory. Google nodes are added and authorized in the n8n interface using the steps in `n8n/N8N_SETUP.md`; personal Google credentials cannot be pre-filled in a project ZIP.
-
-
-## 8. Official documentation
-
-- Ollama model library: https://ollama.com/library/llama3.2
-- Ollama tool support: https://ollama.com/blog/tool-support
-- LangChain ChatOllama reference: https://reference.langchain.com/python/langchain-ollama/chat_models/ChatOllama
-- Google Calendar Python quickstart: https://developers.google.com/workspace/calendar/api/quickstart/python
-- n8n documentation: https://docs.n8n.io/

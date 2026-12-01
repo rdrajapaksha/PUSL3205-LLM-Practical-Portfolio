@@ -157,6 +157,8 @@ Results/
 
 `Results/` initially contains only this explanatory README. The actual experiment outputs appear there after a successful run. Do not expect genuine loss values or generated stories before training has been executed.
 
+![Loss Curve](results/loss_curve.png)
+
 ## 8. Change model/training settings
 
 Edit `config.json` before running the program. Important settings include:
@@ -212,20 +214,3 @@ python -m unittest discover -s tests -v
 ```
 
 To run the full lab, use `python main.py`. If dataset access fails, verify the internet connection and the Hugging Face dataset ID. If your computer runs out of memory, reduce `train_samples`, `validation_samples`, `batch_size`, `n_embd`, `n_layer` or `block_size` in `config.json`.
-
-## 11. Lab report checklist
-
-Use the real files generated in `Results/` to document your own run. A suitable report can include:
-
-- Dataset source, selected number of stories, sample story text and story-length statistics.
-- Character-level vocabulary size and an explanation of special tokens.
-- Examples showing how an input sequence is shifted by one character to form its target sequence.
-- Transformer architecture and the role of each component.
-- Training configuration, hardware/device and epoch-wise training/validation losses.
-- `training_loss.png`, final validation loss and perplexity, with a short interpretation.
-- Generated story examples and comments on coherence, repetition and limitations.
-- The settings experiment table and an explanation of how layers, heads and epochs affected the results.
-- The saved model checkpoint and how it can be loaded for later generation.
-- The performance mechanisms listed above.
-
-**Academic integrity:** run the code on your own machine and use the measured values saved in your own `Results/` folder. Do not report invented results or claim the training succeeded unless the run completed successfully.
