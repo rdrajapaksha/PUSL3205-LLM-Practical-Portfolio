@@ -205,16 +205,4 @@ The following mechanisms are used in the implementation:
 
 These methods do not guarantee high-quality stories. Output quality depends on the selected data subset, model capacity, training time, random seed and hardware. A small character-level model may produce spelling mistakes, repetition or incoherent passages; this is a useful limitation to discuss in the lab report.
 
-## 10. Testing the implementation
 
-Run the offline model/data shape tests (these do not download TinyStories):
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-To run the full lab, use `python main.py`. If dataset access fails, verify the internet connection and the Hugging Face dataset ID. If your computer runs out of memory, reduce `train_samples`, `validation_samples`, `batch_size`, `n_embd`, `n_layer` or `block_size` in `config.json`.
-<<<<<<< HEAD
-=======
-
->>>>>>> origin/main
