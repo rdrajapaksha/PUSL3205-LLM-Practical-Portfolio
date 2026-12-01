@@ -1,13 +1,7 @@
 **Student Name:** Ravindu Rajapaksha  
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
-<<<<<<< HEAD
 
-PUSL 3205 – Large Language Models and Generative AI
-=======
->>>>>>> 330eaa2 (Update ReadMe Files)
-
-Practical Laboratory Exercises
 
 Lab Sheet 01 – Sentiment Analysis Using Traditional Machine Learning
 
@@ -810,17 +804,3 @@ Conclusion
 These practical laboratory exercises provide hands-on experience in developing AI-powered applications, starting from traditional NLP and Machine Learning techniques and progressing towards advanced Generative AI systems.
 
 The exercises demonstrate how language models can be trained, fine-tuned, connected to external knowledge sources, and integrated with tools to perform real-world tasks.
-
-<<<<<<< HEAD
-By exploring Transformer models, LLM fine-tuning, Retrieval-Augmented Generation, AI Agent development, persistent memory, API integration, and workflow automation, these practical sessions provide a strong foundation for understanding and developing modern LLM-based applications.
-
-Module: PUSL 3205 – Large Language Models and Generative AI
-
-Repository: Practical Laboratory Exercises
-
-Programming Language: Python
-
-Main Focus Areas: NLP, Machine Learning, Deep Learning, LLMs, RAG, AI Agents, and Workflow Automation.
-=======
-By exploring Transformer models, LLM fine-tuning, Retrieval-Augmented Generation, AI Agent development, persistent memory, API integration, and workflow automation, these practical sessions provide a strong foundation for understanding and developing modern LLM-based applications.
->>>>>>> 330eaa2 (Update ReadMe Files)

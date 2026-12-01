@@ -2,7 +2,13 @@
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
 
+<<<<<<< HEAD
 # Lab 04 -- Fine-Tuning an LLM using LoRA-
+=======
+# Lab 04 -- Fine-Tuning an LLM using LoRA
+
+------------------------------------------------------------------------
+>>>>>>> origin/main
 
 ## 1. Laboratory Session
 

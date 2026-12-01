@@ -214,3 +214,7 @@ python -m unittest discover -s tests -v
 ```
 
 To run the full lab, use `python main.py`. If dataset access fails, verify the internet connection and the Hugging Face dataset ID. If your computer runs out of memory, reduce `train_samples`, `validation_samples`, `batch_size`, `n_embd`, `n_layer` or `block_size` in `config.json`.
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/main
