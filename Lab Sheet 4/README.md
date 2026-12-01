@@ -80,9 +80,9 @@ training operations.
 
 **Evidence:**
 
-![Environment and GPU verification](screenshots/01.png)
+![Environment and GPU verification](./screenshots/01.png)
 
-![Library installation and verification](screenshots/02.png)
+![Library installation and verification](./screenshots/02.png)
 
 ## 4. Tasks and Implementation
 
@@ -121,9 +121,9 @@ original and fine-tuned models. They were not used as training examples.
 
 **Evidence:**
 
-![Dataset creation and validation](screenshots/03.png)
+![Dataset creation and validation](./screenshots/03.png)
 
-![Dataset categories and split](screenshots/04.png)
+![Dataset categories and split](./screenshots/04.png)
 
 ### 4.2 Pretrained model selection
 
@@ -144,7 +144,7 @@ compute capability 7.5 and does not support BF16 in this setup.
 
 **Evidence:**
 
-![Base model architecture](screenshots/05.png)
+![Base model architecture](./screenshots/05.png)
 
 ### 4.3 Original model baseline
 
@@ -159,7 +159,7 @@ This baseline provides a point of comparison for the fine-tuned model.
 
 **Evidence:**
 
-![Original model baseline responses](screenshots/06.png)
+![Original model baseline responses](./screenshots/06.png)
 
 ### 4.4 LoRA configuration using PEFT
 
@@ -213,7 +213,7 @@ memory-constrained environments.
 
 **Evidence:**
 
-![LoRA configuration](screenshots/07.png)
+![LoRA configuration](./screenshots/07.png)
 
 
 ### 4.5 Supervised fine-tuning with TRL
