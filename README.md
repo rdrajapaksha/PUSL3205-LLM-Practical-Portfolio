@@ -77,7 +77,7 @@ Although Bag of Words with Logistic Regression achieved a slightly higher test a
 
 <p align="center">
   <img
-    src="./Lab%20Sheet%201/Screenshot/11.png"
+    src="./Lab%20Sheet%201/Screenshots/11.png"
     alt="Sentiment Classification Model Comparison"
     width="720"
   >
@@ -97,7 +97,7 @@ FocusMate was developed as a collaborative product-design concept addressing dis
 The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant. The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
 <p align="center">
-  <img src="Lab%20Sheet%202/screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
+  <img src="Lab%20Sheet%202/Screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
 </p>
 
 An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
