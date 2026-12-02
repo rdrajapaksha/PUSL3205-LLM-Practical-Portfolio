@@ -481,7 +481,16 @@ PUSL3205_Practical_Portfolio/
 ├── Lab Sheet 5/                      # Multi-PDF RAG assistant
 └── Lab Sheet 6/                      # Tool-using agents
 ```
+## Laboratory roadmap
 
+| Lab | Practical focus | Main artefact | Documentation |
+|---|---|---|---|
+| 01 | Traditional NLP and sentiment classification | BOW / TF-IDF classifiers | [Lab 01 README](Lab%20Sheet%201/README.md) |
+| 02 | LLMs in everyday life; product concept | FocusMate concept and group activity | [Lab 02 README](Lab%20Sheet%202/README.md) |
+| 03 | Build a Tiny Transformer | Character-level TinyStories model and StoryForge UI | [Lab 03 README](Lab%20Sheet%203/README.md) |
+| 04 | Parameter-efficient fine-tuning | LoRA / QLoRA notebook and evaluation records | [Lab 04 README](Lab%20Sheet%204/README.md) |
+| 05 | Retrieval-Augmented Generation | Multi-PDF University RAG assistant | [Lab 05 README](Lab%20Sheet%205/README.md) |
+| 06 | Tool-using AI agents | Calculator, memory, RAG and integrations | [Lab 06 README](Lab%20Sheet%206/README.md) |
 ---
 
 <p align="center">
