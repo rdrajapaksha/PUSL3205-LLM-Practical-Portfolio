@@ -162,9 +162,11 @@ Overall, this module has strengthened my technical foundation in Machine Learnin
 
 The following links provide access to the individual laboratory documentation, including implementation details, source code, practical results, and supporting screenshots.
 
-1. [Lab 01 – Machine Learning and Sentiment Analysis](./Lab Sheet 1/README.md)
-2. [Lab 02 – LLMs in Everyday Life: FocusMate](./Lab Sheet 2/README.md)
-3. [Lab 03 – Developing a Tiny Transformer Language Model](./Lab Sheet 3/README.md)
-4. [Lab 04 – Fine-Tuning an LLM using LoRA](./Lab Sheet 4/README.md)
-5. [Lab 05 – Retrieval-Augmented Generation (RAG) Pipeline](./Lab Sheet 5/README.md)
-6. [Lab 06 – Building a Tool-Using AI Agent with Ollama](./Lab Sheet 6/README.md)
+1. [Lab 01 – Machine Learning and Sentiment Analysis](Lab Sheet 1/README.md)
+2. [Lab 02 – LLMs in Everyday Life: FocusMate](Lab Sheet 2/README.md)
+3. [Lab 03 – Developing a Tiny Transformer Language Model](Lab Sheet 3/README.md)
+4. [Lab 04 – Fine-Tuning an LLM using LoRA](Lab Sheet 4/README.md)
+5. [Lab 05 – Retrieval-Augmented Generation (RAG) Pipeline](Lab Sheet 5/README.md)
+6. [Lab 06 – Building a Tool-Using AI Agent with Ollama](Lab Sheet 6/README.md)
+
+

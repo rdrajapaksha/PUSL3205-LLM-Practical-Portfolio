@@ -21,7 +21,7 @@ The group identified a common student problem: difficulty maintaining concentrat
 
 ## 2. Objective
 
-The objective was to identify a real-world problem affecting students and design an AI-powered product to address it, applying ideas from Natural Language Processing, Computer Vision, Machine Learning, recommendation systems and Large Language Models to a practical scenario.
+The objective of this laboratory session was to explore how Large Language Models can support product development in everyday life. Our group focused on identifying common student distractions and proposing an AI-powered solution through collaborative brainstorming, concept design and presentation.
 
 ## 3. Problem Statement
 
@@ -29,7 +29,7 @@ Students face many distractions during study sessions, including social media no
 
 Existing productivity applications mainly focus on time management or blocking applications. They do not address environmental distractions, notification prioritisation and attention monitoring together, and they usually apply the same rules to every student.
 
-## 4. Tasks and Implementation
+## 4. Tasks and Group Activity
 
 The group activity involved six design tasks:
 
@@ -41,6 +41,14 @@ The group activity involved six design tasks:
 6. **Plan evaluation:** Select measurable indicators for a future user trial.
 
 The system has not been implemented or experimentally validated. The technologies and features described here are proposed design choices.
+
+### 4.1 Group Collaboration and Presentation
+
+Our group was assigned the scenario "The Distracted Student". We discussed common challenges students face while studying and explored our own ideas for addressing them. Through group discussions and collaborative brainstorming, we developed FocusMate as our own product concept. All group members contributed to developing the idea, identifying suitable features and preparing the presentation.
+
+We presented our proposed solution during the laboratory session using two visual infographics to explain the product features, system components and proposed AI architecture.
+
+The activity focused on collaborative idea development, conceptual design and presentation rather than software implementation.
 
 ## 5. Product Concept
 
@@ -133,6 +141,14 @@ Example insight (illustrative): "Your average completed study session increased 
 
 **Recommendation example:** If the camera estimates prolonged eye closure and the app detects a long study session, FocusMate may recommend a short break.
 
+### 7.1 Role of Large Language Models
+
+In the proposed FocusMate system, an LLM would support students through the optional AI Study Assistant. It could summarise lecture notes, explain difficult concepts and generate revision questions based on learning materials.
+
+Unlike the computer vision and notification classification components, the LLM would mainly support language-based learning activities.
+
+These capabilities were explored at the conceptual level. No LLM was integrated or tested as part of this activity.
+
 ## 8. Comparison with Existing Solutions
 
 | Capability | Typical app-blocking and timer apps | FocusMate |
@@ -216,15 +232,15 @@ The group activity produced the FocusMate design proposal. The full list of outp
 
 ### 13.1 System Overview
 
-The infographic shows the main components, key features, AI capabilities and an example use-case flow.
+This infographic presents our conceptual visual mock-up of FocusMate, including the proposed mobile application interface, smart headset and eye-tracking camera. It also illustrates the key features, AI capabilities and an example use-case flow.
 
-![FocusMate System Overview](screenshots/FocusMate_%20AI%20Student%20Focus%20System.png)
+![FocusMate System Overview](screenshots/focusmate-system-overview.png)
 
 ### 13.2 System Architecture
 
 The diagram shows the input components, data collection and preprocessing, the AI Processing Engine, the Adaptive Focus Engine and the system outputs.
 
-![FocusMate System Architecture](screenshots/FocusMate%20System%20Architecture%20Infographic.png)
+![FocusMate System Architecture](screenshots/focusmate-system-architecture.png)
 
 ## 14. Observations and Critical Analysis
 
@@ -243,15 +259,18 @@ A key limitation is that eye movement and app usage cannot directly measure unde
 
 ## 15. Learning Outcomes
 
-Through this group activity, I gained experience in:
+This activity helped me understand how AI could address everyday problems through practical product design. Working with my group to develop the FocusMate concept showed me the importance of understanding user needs before selecting suitable AI technologies.
 
-- Identifying real-world problems that can be addressed with AI.
-- Understanding how AI can be integrated into everyday applications.
-- Exploring practical uses of Computer Vision, NLP, Machine Learning and recommendation systems.
-- Understanding practical applications of Large Language Models in education.
-- Designing an integrated AI-powered product with a user-centred approach.
-- Identifying privacy, security, accessibility and ethical considerations.
-- Evaluating the practicality and limitations of AI-based solutions.
+Through this laboratory activity, I learned to:
+
+- Identify everyday problems that could be addressed using AI.
+- Develop an original product concept through collaborative brainstorming.
+- Understand the different roles of Computer Vision, NLP, Machine Learning and recommendation systems.
+- Explore potential applications of Large Language Models in education.
+- Consider privacy, safety, accessibility and affordability when designing AI-powered products.
+- Recognise the practical limitations of proposed AI solutions.
+- Communicate technical ideas through group discussions, visual designs and presentations.
+
 
 ## 16. Tools and Technologies
 

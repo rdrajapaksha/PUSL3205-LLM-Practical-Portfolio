@@ -2,805 +2,348 @@
 **Student ID:** 10965292  
 **Module:** PUSL3205 – Large Language Models and Generative AI
 
+# Large Language Models and Generative AI — Practical Portfolio
 
-Lab Sheet 01 – Sentiment Analysis Using Traditional Machine Learning
+## 1. Portfolio Overview
 
-Description
+This portfolio documents my practical work completed throughout the Large Language Models and Generative AI module. It demonstrates my learning journey from traditional machine learning approaches for natural language processing to advanced generative AI techniques, including Transformer-based language modelling, parameter-efficient fine-tuning, Retrieval-Augmented Generation (RAG), and AI agent development.
 
-This practical introduces the fundamental concepts of Natural Language Processing (NLP) and Traditional Machine Learning through a sentiment analysis application. The main objective is to process textual data and classify sentences or reviews into positive and negative sentiment categories.
+Each laboratory combines theoretical knowledge with practical implementation, experimentation, and evaluation. The portfolio includes individual laboratory documentation, source code, Jupyter notebooks, experimental results, visual evidence, and critical reflections.
 
-It covers essential text preprocessing techniques, including converting text into lowercase, removing unnecessary characters and punctuation, and handling extra whitespace. The practical also explores Bag of Words (BOW) and TF-IDF techniques to convert textual data into numerical representations suitable for Machine Learning algorithms.
+Beyond successful implementations, I have also considered the limitations of each approach, the reliability of experimental findings, and the importance of developing responsible and trustworthy AI applications.
 
-Classification models are trained and evaluated using standard performance metrics. Finally, the trained model is tested with new sentences to predict their sentiment.
+## 2. Learning Progression
 
-Objective
+The laboratory activities follow a structured progression, moving from fundamental machine learning concepts towards advanced generative AI systems and intelligent automation.
 
-To understand basic NLP operations, perform text preprocessing, extract meaningful features from text, and build a Machine Learning model for sentiment classification.
+```mermaid
+flowchart TD
+    A["01 · Machine Learning Foundations<br/>Text Classification & Evaluation"]
+    B["02 · AI Application Design<br/>User-Centred AI Solutions"]
+    C["03 · Language Model Development<br/>Transformer Architecture"]
+    D["04 · Model Adaptation<br/>LoRA & QLoRA Fine-Tuning"]
+    E["05 · Knowledge-Grounded Generation<br/>Retrieval-Augmented Generation"]
+    F["06 · Agentic AI & Automation<br/>Tool Integration & Human Oversight"]
 
-Technologies Used
+    A --> B --> C --> D --> E --> F
 
-* Python
-* Pandas
-* NumPy
-* NLTK
-* Scikit-learn
-* Matplotlib
-* Seaborn
+    classDef stage fill:#f1f5f9,stroke:#64748b,color:#1e293b,stroke-width:1px;
+    class A,B,C,D,E,F stage;
+```
 
-Dataset
+This progression demonstrates how theoretical understanding can be translated into practical AI solutions through implementation, experimentation, critical evaluation, and responsible development.
 
-UCI Sentiment Labelled Sentences Dataset:
+## 3. Laboratory Portfolio
 
-https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences
+| Lab | Topic | Project or Activity | Documentation |
+|---|---|---|---|
+| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](Lab-01-Machine-Learning/README.md) |
+| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](Lab-02-LLM-Everyday-Life/README.md) |
+| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](Lab-03-Tiny-Transformer/README.md) |
+| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](Lab-04-Fine-Tune/README.md) |
+| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](Lab-05-RAG-Pipeline/README.md) |
+| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](Lab-06-AI-Agents/README.md) |
 
-Tasks Implemented
+### Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
-* Downloaded and loaded the sentiment dataset.
-* Performed text preprocessing.
-* Converted text into lowercase.
-* Removed unnecessary characters and punctuation.
-* Removed extra whitespace.
-* Created a cleaned-text column.
-* Compared original and preprocessed text.
-* Explored positive and negative reviews.
-* Identified frequently occurring words.
-* Split the dataset into training and testing sets.
-* Created Bag of Words (BOW) representations.
-* Applied TF-IDF feature extraction.
-* Trained Machine Learning classification models.
-* Evaluated model performance.
-* Tested the trained model using new sentences.
+This laboratory established the foundations of Natural Language Processing (NLP) through binary sentiment classification using the UCI Sentiment Labelled Sentences dataset.
 
-Output
+I implemented four classification pipelines by combining Bag of Words and TF-IDF feature extraction with Logistic Regression and Linear Support Vector Machines.
 
-* Original and cleaned text comparisons.
-* Positive and negative sentiment examples.
-* Frequently occurring words.
-* Numerical text representations.
-* Trained sentiment classification model.
-* Accuracy, Precision, Recall, and F1-Score results.
-* Sentiment predictions for new sentences.
+The implementation included dataset validation, duplicate removal, text preprocessing, exploratory data analysis, stratified splitting, cross-validation, and independent test evaluation.
 
-Learning Outcomes
+**Key Experimental Results**
 
-* Understanding fundamental NLP concepts.
-* Performing text cleaning and preprocessing.
-* Converting textual data into numerical features.
-* Applying traditional Machine Learning algorithms.
-* Evaluating classification model performance.
+| Metric | Result |
+|---|---:|
+| Original dataset | 3,000 reviews |
+| Cleaned dataset | 2,970 reviews |
+| Training samples | 2,376 |
+| Test samples | 594 |
+| Selected model | TF-IDF + Linear SVM |
+| Mean cross-validation macro F1 | 80.67% |
+| Selected model test accuracy | 85.02% |
+| Selected model test macro F1 | 85.02% |
 
-⸻
+Although Bag of Words with Logistic Regression achieved a slightly higher test accuracy of 85.19%, TF-IDF with Linear SVM was retained because model selection was based on cross-validation performance rather than test-set results.
 
-Lab Sheet 02 – AI in Everyday Challenges
+<p align="center">
+  <img src="Lab-01-Machine-Learning/results/lab01_model_comparison.png" alt="Sentiment classification model comparison" width="720">
+</p>
 
-Description
+The experiment highlighted the importance of preventing data leakage and following appropriate model selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
 
-This practical explores how Large Language Models (LLMs) can be applied to identify and solve common challenges faced by university students. The main objective is to use Generative AI as a product-development partner to generate creative ideas and design practical solutions for real-world problems.
+**Resources:** [Laboratory Report](Lab-01-Machine-Learning/README.md) | [Notebook](Lab-01-Machine-Learning/notebook/Lab01_Sentiment_Analysis.ipynb) | [Experimental Results](Lab-01-Machine-Learning/results/)
 
-Students investigate different everyday challenges and use LLMs to brainstorm innovative product concepts, identify target users, define key features, and develop visual prototypes or mock-ups.
+---
 
-This activity demonstrates how Artificial Intelligence can support creative thinking, problem-solving, product ideation, and early-stage product development.
+### Lab 02 — LLMs in Everyday Life
 
-Objective
+#### FocusMate: AI-Powered Student Productivity Concept
 
-To understand the practical applications of LLMs in real-world problem-solving and explore how Generative AI can assist in developing innovative product ideas.
+FocusMate was developed as a collaborative product design concept addressing distractions and productivity challenges experienced by students.
 
-Technologies Used
+The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant.
 
-* Large Language Models (LLMs)
-* Generative AI
-* Prompt Engineering
-* AI-Based Product Ideation Tools
-* Visual Prototyping Tools
+The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
-Challenges Explored
+<p align="center">
+  <img src="Lab-02-LLM-Everyday-Life/screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
+</p>
 
-1. The Forgetful Student: Developing a solution to help students remember and manage important daily belongings.
-2. The Distracted Student: Designing a product that helps students maintain concentration and reduce distractions while studying.
-3. The Food Waster: Creating a solution to reduce unnecessary food waste and manage leftover food.
-4. The Dehydrated Student: Developing a product that encourages students to maintain better drinking habits.
-5. The Busy Student: Designing a solution to organize schedules, assignments, activities, and deadlines.
-6. The Plastic Problem: Developing a product that encourages students to reduce single-use plastic consumption.
-7. The Overloaded Student: Creating a solution to organize and simplify the items students carry every day.
-8. The Budget-Challenged Student: Designing a product that helps students monitor expenses and manage their budgets.
+An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
 
-Tasks Implemented
+FocusMate represents a proposed AI product concept rather than a fully implemented application.
 
-* Identified a real-world student problem.
-* Used LLMs to brainstorm potential solutions.
-* Developed an innovative product concept.
-* Created a suitable product name.
-* Identified the target audience.
-* Defined the main product features.
-* Designed a visual prototype or mock-up.
-* Explained how Generative AI supported the development process.
+**Resources:** [Laboratory Report](Lab-02-LLM-Everyday-Life/README.md) | [Group Activity](Lab-02-LLM-Everyday-Life/group-activity/) | [System Architecture](Lab-02-LLM-Everyday-Life/screenshots/focusmate-system-architecture.png)
 
-Output
+---
 
-* Innovative product concepts.
-* Product names and descriptions.
-* Target user identification.
-* Proposed product features.
-* Visual prototypes or mock-ups.
-* Short group presentations explaining the problem, proposed solution, and use of LLMs.
+### Lab 03 — Developing a Tiny Transformer
 
-Learning Outcomes
+#### StoryForge AI: Character-Level Story Generation
 
-* Understanding real-world applications of Generative AI.
-* Developing effective prompts for LLMs.
-* Applying AI to creative problem-solving.
-* Generating and evaluating product ideas.
-* Understanding how AI supports product development.
+In this laboratory, I implemented and trained a small autoregressive Transformer language model using subsets of the TinyStories dataset.
 
-⸻
+The architecture incorporates token embeddings, positional embeddings, masked multi-head self-attention, feed-forward networks, residual connections, and layer normalisation.
 
-Lab Sheet 03 – Developing a Tiny Transformer Language Model
+Three model versions were developed to investigate model configuration, sequence preparation, training strategies, and evaluation protocols. The final revised model was integrated into a Gradio application for interactive story generation.
 
-Description
+**Final Revised Model — Experimental Results**
 
-This practical focuses on understanding the internal architecture and working principles of Transformer-based language models through the development of a small language model.
+| Metric | Result |
+|---|---:|
+| Training stories | 15,000 |
+| Trainable parameters | 3,271,772 |
+| Transformer layers | 4 |
+| Attention heads | 8 |
+| Context length | 256 |
+| Completed epochs | 30 |
+| Final validation loss | 0.658917 |
+| Final validation perplexity | 1.932699 |
+| Training-target coverage | 100% |
 
-The TinyStories dataset is used to prepare training data and explore how language models learn patterns from textual information. The implementation covers tokenization, input and target sequence preparation, token embeddings, positional embeddings, masked multi-head self-attention, feed-forward networks, residual connections, and layer normalization.
+<p align="center">
+  <img src="Lab-03-Tiny-Transformer/results/revised_training_performance.png" alt="Revised Transformer training and validation performance" width="720">
+</p>
 
-The model is trained using next-token prediction with Cross-Entropy Loss and backpropagation. Training and validation performance are monitored using loss curves, while validation loss and perplexity are used to evaluate the model.
+The revised model retained all eligible training targets and introduced explicit story-boundary modelling. However, the improved model achieved slightly lower loss under both common test protocols.
 
-Finally, the trained Transformer generates new stories based on user-provided prompts, providing practical experience with the fundamental mechanisms behind modern language models.
+The revised model was selected for StoryForge AI because of its sequence coverage and EOS-based generation capabilities, rather than claiming that it achieved the best performance under every evaluation condition.
 
-Objective
+All three saved model checkpoints passed strict loading, vocabulary consistency, and inference verification.
 
-To understand Transformer architecture and implement a small language model capable of learning textual patterns and generating new text.
+**Resources:** [Laboratory Report](Lab-03-Tiny-Transformer/README.md) | [Notebook](Lab-03-Tiny-Transformer/notebooks/Lab03_Tiny_Transformer.ipynb) | [Experimental Results](Lab-03-Tiny-Transformer/results/) | [Application Interface](Lab-03-Tiny-Transformer/results/storyforge_revised_interface.png)
 
-Technologies Used
+---
 
-* Python
-* PyTorch
-* Hugging Face Datasets
-* TinyStories Dataset
-* Matplotlib
-* Transformer Architecture
+### Lab 04 — Parameter-Efficient Fine-Tuning
 
-Dataset
+#### ByteNova: Computer Shop Customer Support Assistant
 
-TinyStories – Hugging Face:
+ByteNova investigates the use of parameter-efficient fine-tuning to adapt a small instruction-tuned language model to a fictional computer shop's customer support requirements.
 
-https://huggingface.co/datasets/roneneldan/TinyStories
+I prepared a domain-specific dataset containing 120 question-answer pairs across ten categories and conducted two QLoRA experiments using Qwen2.5-0.5B-Instruct with 4-bit NF4 quantisation.
 
-Tasks Implemented
+The implementation included group-aware dataset partitioning, supervised fine-tuning, validation-based checkpoint selection, response evaluation, and adapter verification.
 
-* Loaded and explored the TinyStories dataset.
-* Selected a subset of stories for training.
-* Performed character-level tokenization or tokenizer-based preprocessing.
-* Created input and target sequences.
-* Implemented token embeddings.
-* Implemented positional embeddings.
-* Developed masked multi-head self-attention.
-* Implemented feed-forward layers.
-* Added residual connections and layer normalization.
-* Initialized model parameters.
-* Configured the loss function and optimizer.
-* Trained the Transformer using next-token prediction.
-* Applied backpropagation and parameter updates.
-* Monitored training and validation loss.
-* Evaluated validation loss and perplexity.
-* Generated stories using starting prompts.
-* Experimented with Transformer layers, attention heads, and training epochs.
-* Saved trained model parameters and configuration.
+**Experimental Comparison**
 
-Output
+| Metric | Original | Experiment 01 | Experiment 02 |
+|---|---:|---:|---:|
+| Best validation loss | - | 1.5580 | 1.4339 |
+| Strict factual accuracy (28 questions) | 7.14% | 10.71% | 14.29% |
+| Held-out accuracy (18 questions) | 0.00% | 5.56% | 5.56% |
+| Fresh evaluation accuracy (12 questions) | 16.67% | 41.67% | 41.67% |
 
-* Sample stories from the TinyStories dataset.
-* Tokenized training sequences.
-* Transformer model architecture.
-* Training and validation loss graphs.
-* Validation loss and perplexity values.
-* Generated stories using text prompts.
-* Saved model parameters and configuration.
+The response assessments were AI-assisted, with limited personal student review of selected factual correctness scores in the main evaluation. Consequently, the results should not be interpreted as an independent human evaluation.
 
-Learning Outcomes
+Both fine-tuned models demonstrated improvements on selected questions, but factual errors, unsupported claims, and limited generalisation remained significant concerns.
 
-* Understanding the internal structure of Transformers.
-* Understanding token and positional embeddings.
-* Learning how self-attention mechanisms work.
-* Implementing next-token prediction.
-* Training a small language model.
-* Evaluating language models using loss and perplexity.
-* Understanding the fundamentals of text generation.
+The experiment demonstrated that lower validation loss does not necessarily translate into reliable factual responses. It also motivated the investigation of Retrieval-Augmented Generation in the following laboratory.
 
-⸻
+**Resources:** [Laboratory Report](Lab-04-Fine-Tune/README.md) | [Notebook](Lab-04-Fine-Tune/notebooks/Lab04_ByteNova_Fine_Tuning.ipynb) | [Final Evaluation](Lab-04-Fine-Tune/results/evaluation/reviewed/final_model_metrics.csv) | [Fresh Evaluation](Lab-04-Fine-Tune/results/fresh_evaluation/fresh_model_metrics.csv)
 
-Lab Sheet 04 – Fine-Tuning an LLM Using LoRA/QLoRA
+---
 
-Description
+### Lab 05 — Retrieval-Augmented Generation
 
-This practical introduces Large Language Model fine-tuning techniques, focusing on adapting pre-trained instruction-tuned language models to specific application domains.
+#### UniGuide AI: Intelligent University Knowledge Assistant
 
-It explores Parameter-Efficient Fine-Tuning (PEFT) methods, particularly Low-Rank Adaptation (LoRA) and Quantized Low-Rank Adaptation (QLoRA). These approaches help reduce the number of trainable parameters and memory requirements compared with traditional full-model fine-tuning.
+UniGuide AI is a locally executed Retrieval-Augmented Generation (RAG) application designed to answer university-related questions using information retrieved from university PDF documents.
 
-The practical uses Hugging Face libraries to configure and execute the fine-tuning process. A small domain-specific question-and-answer dataset is prepared and used to train the selected language model through supervised fine-tuning.
+The system integrates Llama 3.2 3B, Qwen3 embeddings, LangChain, ChromaDB, and Streamlit.
 
-The original and fine-tuned models are then evaluated using the same questions, including unseen questions that were not included in the training dataset. This practical demonstrates how fine-tuning can adapt an existing LLM to provide more relevant responses within a selected domain.
+The implementation includes document ingestion, metadata-aware chunking, semantic retrieval, evidence-grounded generation, source references, abstention, document management, and response logging.
 
-Objective
+The original pipeline was compared with alternative generation approaches using a 20-question development benchmark. A separate eight-question held-out evaluation was subsequently conducted.
 
-To understand and implement LoRA/QLoRA-based fine-tuning techniques and evaluate the performance of a domain-adapted language model.
+**Evaluation Summary**
 
-Technologies Used
+| Metric | Development | Held-out |
+|---|---:|---:|
+| Evaluation questions | 20 | 8 |
+| Retrieval page recall | 100.00% | 100.00% |
+| Citation page recall | 68.75% | 91.67% |
+| Abstention decision accuracy | 75.00% | 100.00% |
+| Unsupported question rejection | 100.00% | 100.00% |
+| Mean factual correctness | 64.58% | 100.00% |
+| Mean response time | 1.66 s | 1.53 s |
 
-* Python
-* Hugging Face Transformers
-* Hugging Face Datasets
-* PEFT
-* TRL
-* Accelerate
-* BitsAndBytes
-* GPU / CUDA (where available)
+<p align="center">
+  <img src="Lab-05-RAG-Pipeline/results/figures/03_rag_approach_comparison.png" alt="Comparison of original and structured RAG approaches" width="720">
+</p>
 
-Models Explored
+The original pipeline was retained because the alternative generation approaches did not consistently improve aggregate development results.
 
-* Qwen/Qwen2.5-0.5B-Instruct
-* HuggingFaceTB/SmolLM2-360M-Instruct
+Although the held-out evaluation achieved strong results, its small sample size, shared source documents, and lack of independent assessment limit the conclusions that can be drawn. A citation mismatch also demonstrated that factual correctness and citation reliability must be evaluated separately.
 
-Tasks Implemented
+**Resources:** [Laboratory Report](Lab-05-RAG-Pipeline/README.md) | [Notebook](Lab-05-RAG-Pipeline/notebooks/Lab05_RAG_Pipeline.ipynb) | [System Architecture](Lab-05-RAG-Pipeline/docs/system_architecture.md) | [Evaluation Results](Lab-05-RAG-Pipeline/results/evaluation/)
 
-* Installed the required Python libraries.
-* Checked GPU availability and memory.
-* Selected a suitable instruction-tuned language model.
-* Created a domain-specific dataset with at least 30 question-and-answer pairs.
-* Configured LoRA using the PEFT library.
-* Explored QLoRA with 4-bit quantization where supported.
-* Configured supervised fine-tuning using TRL’s SFTTrainer.
-* Fine-tuned the selected language model.
-* Tested the original pre-trained model.
-* Tested the fine-tuned model using the same questions.
-* Included unseen questions in the evaluation.
-* Compared the responses generated by both models.
+---
 
-Output
+### Lab 06 — AI Agents and Workflow Automation
 
-* GPU availability and memory information.
-* Custom question-and-answer dataset.
-* LoRA/QLoRA configuration.
-* Fine-tuned model or adapter files.
-* Original model responses.
-* Fine-tuned model responses.
-* Comparison of model performance.
+#### Cognivex AI: Intelligent University Assistant
 
-Learning Outcomes
+Cognivex AI extends language model capabilities through tool calling, persistent memory, document retrieval, and external service integration.
 
-* Understanding LLM fine-tuning.
-* Understanding Parameter-Efficient Fine-Tuning.
-* Implementing LoRA and QLoRA.
-* Learning the role of quantization.
-* Using Hugging Face libraries for fine-tuning.
-* Evaluating the impact of fine-tuning on model responses.
+The project was developed progressively using Python-based agents and an n8n automation workflow supported by a locally executed Ollama language model.
 
-⸻
+| Component | Implementation |
+|---|---|
+| Part A | Calculator and multi-tool agents, including Windows desktop automation |
+| Part B | SQLite-based persistent conversation memory |
+| Part C | Integration with the Lab 05 university RAG pipeline |
+| Part D | Google Calendar retrieval, availability checking, and approved event creation |
+| Part E | n8n workflow automation and Google Workspace integration |
 
-Lab Sheet 05 – Retrieval-Augmented Generation (RAG)
+The final n8n workflow contains 14 nodes and demonstrates calendar operations, student record retrieval and updates, document creation, and email notifications.
 
-Description
+Human approval was incorporated before selected external actions, while the Python calendar implementation includes explicit conflict checking.
 
-This practical focuses on designing and implementing a Retrieval-Augmented Generation (RAG) system that combines document retrieval with Large Language Model-based answer generation.
+The Python and n8n components were evaluated through separate demonstrations. The final n8n workflow does not directly integrate the Python RAG pipeline or its explicit calendar conflict-checking logic.
 
-The main objective is to develop a university knowledge assistant that can retrieve relevant information from university documents and generate context-based answers to user questions.
+This laboratory demonstrated that reliable agent development requires more than connecting a language model to tools. Input validation, appropriate permissions, memory management, error handling, and human oversight are equally important.
 
-The implementation uses Python, LangChain, Ollama, ChromaDB, and local language models, including Llama 3.2 3B and Qwen3 Embedding 0.6B. The workflow includes document loading, text extraction, text chunking, embedding generation, vector storage, semantic retrieval, and response generation using the retrieved context.
+**Resources:** [Laboratory Report](Lab-06-AI-Agents/README.md) | [Final Exercise](Lab-06-AI-Agents/docs/final_exercise.md) | [Workflow Exports](Lab-06-AI-Agents/workflows/) | [Verification Results](Lab-06-AI-Agents/results/)
 
-The practical also demonstrates running the system locally and interacting with it through a question-answering interface. As an additional task, the application is extended to support multiple PDF documents and user-uploaded PDFs, allowing users to ask questions based on their own documents.
+## 4. Technical Competencies
 
-Objective
+The practical activities provided hands-on experience across several areas of machine learning and generative AI development.
 
-To understand the RAG architecture and develop a document-based question-answering application using locally hosted LLMs and vector databases.
+| Area | Practical Competencies | Laboratory |
+|---|---|---|
+| Data Preparation | Dataset validation, preprocessing, duplicate detection, and partitioning | 01, 03, 04 |
+| Traditional NLP | Bag of Words, TF-IDF, and sentiment classification | 01 |
+| AI Product Design | User-centred design, system architecture, and feasibility analysis | 02 |
+| Deep Learning | Causal attention, Transformer architecture, and autoregressive generation | 03 |
+| Model Adaptation | LoRA, QLoRA, quantisation, and supervised fine-tuning | 04 |
+| Knowledge Retrieval | Document processing, embeddings, vector databases, and semantic search | 05, 06 |
+| AI Application Development | Gradio, Streamlit, and local model integration | 03, 05 |
+| Agent Development | Tool calling, persistent memory, and external API integration | 06 |
+| Workflow Automation | Docker, n8n, and Google Workspace integration | 06 |
+| Experimental Evaluation | Cross-validation, loss, perplexity, factual correctness, and functional testing | 01, 03, 04, 05, 06 |
 
-Technologies Used
+## 5. Critical Evaluation Across the Portfolio
 
-* Python
-* LangChain
-* LangChain Community
-* LangChain Ollama
-* LangChain Chroma
-* Ollama
-* Llama 3.2 3B
-* Qwen3 Embedding 0.6B
-* ChromaDB
-* Streamlit
-* PyMuPDF
-* python-docx
-* Sentence Transformers
-* Python Virtual Environment
+Several important observations emerged throughout the laboratory activities.
 
-Models Used
+### Evaluation and Model Selection
 
-LLM: Llama 3.2 3B
+The sentiment classification experiments demonstrated the importance of selecting models using validation performance rather than the highest observed test accuracy. The Transformer experiments further showed how differences in evaluation protocols can influence the interpretation of model performance.
 
-Embedding Model: Qwen3 Embedding 0.6B
+### Fine-Tuning and Factual Reliability
 
-Tasks Implemented
+The ByteNova experiments demonstrated that successful fine-tuning and reduced validation loss do not guarantee reliable factual knowledge. Limited generalisation and unsupported claims remained important challenges despite improvements on selected questions.
 
-* Created and configured a Python virtual environment.
-* Installed the required Python dependencies.
-* Installed Ollama locally.
-* Downloaded the Llama 3.2 3B language model.
-* Downloaded the Qwen3 Embedding 0.6B model.
-* Verified the installed Ollama models.
-* Configured and checked ChromaDB.
-* Created an ingest.py script for document ingestion.
-* Loaded and processed university documents.
-* Split documents into smaller text chunks.
-* Generated embeddings from document chunks.
-* Stored document embeddings in ChromaDB.
-* Created a rag_pipeline.py script.
-* Implemented semantic retrieval.
-* Connected the retriever with the local LLM.
-* Generated answers using retrieved document context.
-* Built a chat-based university question-answering interface.
-* Extended the application to support multiple PDFs.
-* Added functionality for users to upload their own PDF documents.
+### Retrieval and Answer Generation
 
-RAG Workflow
+UniGuide AI demonstrated that successful retrieval does not necessarily lead to complete, correct, or appropriately cited answers. Retrieval quality, generation quality, and citation reliability therefore require separate evaluation.
 
-1. User submits a question.
-2. The system processes the question.
-3. Relevant document chunks are retrieved from ChromaDB.
-4. Retrieved context is passed to the LLM.
-5. The LLM generates a context-based answer.
-6. The generated response is displayed to the user.
+### Agent Reliability and Human Oversight
 
-Output
+Cognivex AI highlighted the additional risks introduced when language models interact with external tools and services. Approval mechanisms, validation, and restricted permissions are necessary safeguards, but they do not eliminate every possible failure.
 
-* Successful installation of local LLM and embedding models.
-* ChromaDB installation verification.
-* Document ingestion and indexing.
-* University document retrieval results.
-* Answers to university-related questions.
-* Terminal-based RAG question-answering interface.
-* Streamlit-based University AI Assistant interface.
-* Multiple PDF document processing functionality.
+Together, these observations demonstrate the importance of evaluating AI systems according to their intended tasks, available evidence, and practical limitations rather than relying on a single performance measure.
 
-Learning Outcomes
+## 6. Technologies and Development Environment
 
-* Understanding Retrieval-Augmented Generation.
-* Implementing document ingestion pipelines.
-* Learning text chunking and embedding generation.
-* Working with vector databases.
-* Implementing semantic search.
-* Integrating local LLMs with external knowledge sources.
-* Developing document-based AI applications.
+| Category | Technologies |
+|---|---|
+| Programming | Python, PowerShell |
+| Development | Jupyter Notebook, Visual Studio Code |
+| Data Analysis | Pandas, NumPy |
+| Visualisation | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Deep Learning | PyTorch, CUDA |
+| Language Models | Hugging Face Transformers, Qwen2.5, Llama 3.2 |
+| Fine-Tuning | PEFT, TRL, BitsAndBytes, Accelerate |
+| Retrieval | LangChain, Qwen3 Embeddings, ChromaDB |
+| Application Interfaces | Gradio, Streamlit |
+| Agent Tools | SQLite, PyAutoGUI, PyGetWindow |
+| Automation | Docker, n8n, Google Workspace APIs |
+| Version Control | Git, GitHub |
 
-⸻
+GPU-based model training and fine-tuning were conducted using an NVIDIA RTX 4060 Laptop GPU. Dedicated Python environments were used to manage laboratory-specific dependencies.
 
-Lab Sheet 06 – Enhancing RAG Architectures
+## 7. Repository Organisation
 
-Description
+```text
+LLM-Practical-Portfolio/
+|
+|-- README.md
+|-- Final-Reflection.md
+|
+|-- Lab-01-Machine-Learning/
+|-- Lab-02-LLM-Everyday-Life/
+|-- Lab-03-Tiny-Transformer/
+|-- Lab-04-Fine-Tune/
+|-- Lab-05-RAG-Pipeline/
+|-- Lab-06-AI-Agents/
+|
+|-- requirements/
+`-- .gitignore
+```
 
-This practical investigates advanced Retrieval-Augmented Generation architectures to overcome the limitations of basic RAG implementations.
+Each laboratory contains its own README and relevant implementation materials. Depending on the activity, these include notebooks, source code, datasets, saved models, experimental results, screenshots, and supporting documentation.
 
-The existing university knowledge assistant uses fixed-size text chunking, dense vector retrieval, and top-k similarity search. However, these methods may not always provide accurate and relevant results when handling complex questions, lengthy academic documents, exact terminology, and information distributed across multiple sources.
+## 8. Reproducibility
 
-The practical explores several advanced approaches, including Hybrid Retrieval and Reranking, Context-Aware and Hierarchical RAG, Corrective and Evidence-Verified RAG, Knowledge Graph RAG, and Multilingual University RAG.
+The repository can be cloned using:
 
-Each approach focuses on improving different aspects of information retrieval, contextual understanding, and answer reliability. The proposed solutions are intended to be compared against the baseline RAG system using suitable retrieval and answer-quality evaluation metrics.
+```bash
+git clone https://github.com/rdrajapaksha/PUSL3205-LLM-Practical-Portfolio
+cd PUSL3205-LLM-Practical-Portfolio
+```
 
-Objective
+Each laboratory README provides the relevant environment requirements, execution instructions, and supporting evidence.
 
-To investigate, design, implement, and evaluate advanced RAG techniques that improve retrieval quality, answer accuracy, and the reliability of document-grounded AI applications.
+Separate environments are recommended because the laboratory activities use different Python versions and dependencies.
 
-Technologies and Concepts
+The saved experimental results document the completed work. Re-running training or generation experiments may produce different results because of model configuration, hardware, sampling, and software dependencies.
 
-* Python
-* LangChain
-* Vector Databases
-* BM25
-* Semantic Search
-* Reranking Models
-* Knowledge Graphs
-* Multilingual Embeddings
-* Retrieval Evaluation Metrics
+Fresh installation and complete end-to-end reproduction have not been independently verified for every laboratory.
 
-Advanced RAG Approaches
+## 9. Responsible AI and Professional Practice
 
-1. Hybrid Retrieval and Reranking
+Responsible AI considerations were incorporated throughout the practical activities.
 
-Combines BM25 keyword-based retrieval with vector-based retrieval to improve the identification of relevant document sections. Rank fusion and reranking techniques are used to improve the ordering of retrieved results.
+These included reducing data leakage, recognising potential evaluation bias, documenting model limitations, distinguishing proposed features from implemented functionality, protecting private configuration, and introducing human approval for selected external actions.
 
-Evaluation metrics:
+The laboratory applications remain experimental prototypes. Their results do not establish production-level reliability, security, or generalisation.
 
-* Recall@5
-* Mean Reciprocal Rank (MRR)
-* Answer Correctness
-* Latency
+Further independent evaluation, privacy review, and deployment-specific safeguards would be necessary before using these systems in real-world settings.
 
-2. Context-Aware / Hierarchical RAG
+## 10. Final Reflection
 
-Investigates different document chunking strategies to improve retrieval from lengthy academic documents.
+The practical activities provided valuable experience in the end-to-end development of machine learning and generative AI systems, from dataset preparation and model training to application development, experimental evaluation, and responsible AI practices.
 
-Methods explored:
+My overall learning outcomes, technical challenges, critical observations, and future development priorities are discussed in the [Final Individual Reflection](Final-Reflection.md).
 
-* Fixed-Size Chunking
-* Section-Based Chunking
-* Parent-Child Retrieval
+---
 
-3. Corrective and Evidence-Verified RAG
-
-Introduces retrieval-quality checking and retry mechanisms to identify insufficient or irrelevant retrieved information. The approach aims to reduce unsupported answers and improve abstention accuracy.
-
-4. Knowledge Graph RAG
-
-Uses relationships between university-related entities such as degree programmes, modules, prerequisites, and departments to support complex multi-hop academic questions.
-
-5. Multilingual University RAG
-
-Explores multilingual question answering using English, Sinhala, and Tamil questions against university documents.
-
-Methods explored:
-
-* Multilingual Embeddings
-* Query Translation
-* Cross-Lingual Retrieval
-
-Tasks and Expected Deliverables
-
-* Investigate limitations of the baseline RAG architecture.
-* Select and design an advanced RAG approach.
-* Develop a proposed architecture diagram.
-* Implement the enhanced RAG application.
-* Prepare an evaluation dataset containing questions, reference answers, and supporting documents.
-* Compare the baseline and proposed approaches.
-* Evaluate retrieval quality and answer reliability.
-* Analyse computational cost and system complexity.
-* Prepare a technical report.
-* Demonstrate the working application.
-
-Output
-
-* Proposed advanced RAG architecture.
-* Enhanced RAG application.
-* Source code and setup instructions.
-* Evaluation dataset.
-* Baseline versus proposed approach comparison.
-* Experimental results.
-* Technical report and live demonstration.
-
-Learning Outcomes
-
-* Understanding limitations of basic RAG systems.
-* Exploring advanced retrieval architectures.
-* Learning hybrid search and reranking.
-* Understanding hierarchical document retrieval.
-* Investigating evidence verification.
-* Exploring knowledge graph-based retrieval.
-* Understanding multilingual and cross-lingual retrieval.
-* Evaluating RAG performance through experiments.
-
-Description
-
-This practical focuses on developing intelligent AI Agents that can understand natural-language instructions, select appropriate tools, execute tasks, and generate meaningful responses using a locally hosted Large Language Model.
-
-It begins with a calculator agent that integrates an LLM with an external calculation tool. The implementation is then extended with additional tools for retrieving the current date and time, opening Notepad, searching files, creating text files, and retrieving system information.
-
-The practical further explores AI Agent memory using SQLite, allowing the agent to retrieve previously stored information and maintain conversation context. In addition, a RAG-powered AI Agent is developed by integrating a university knowledge retrieval tool with calculator and memory functionalities.
-
-Google Calendar integration is introduced to retrieve existing events and create new calendar events. Finally, n8n and Docker are used to explore visual workflow automation by connecting a local Ollama model, an AI Agent, memory, and Google Calendar tools.
-
-Overall, this practical demonstrates how LLMs can move beyond simple text generation and interact with external tools to perform useful real-world tasks.
-
-Objective
-
-To understand AI Agent architecture and develop tool-using agents that can perform calculations, manage information, retrieve knowledge, maintain memory, and interact with external applications.
-
-Technologies Used
-
-* Python
-* Ollama
-* Llama 3.2 3B
-* LangChain
-* LangChain Ollama
-* PyAutoGUI
-* PyGetWindow
-* SQLite
-* Google Calendar API
-* OAuth Authentication
-* n8n
-* Docker
-
-Part A – Building a Calculator Agent
-
-Description
-
-This section introduces the development of a basic tool-using AI Agent that can understand mathematical instructions and perform calculations using an external calculator tool.
-
-The local Llama 3.2 3B model is initialized and connected to a calculator tool. An agent execution loop is implemented to allow the LLM to identify calculation requests and execute the appropriate tool.
-
-Tasks Implemented
-
-* Checked the availability of the Llama 3.2 3B model.
-* Installed the required libraries.
-* Imported the necessary modules.
-* Initialized the local LLM.
-* Created a calculator tool.
-* Registered the calculator tool with the LLM.
-* Implemented the agent execution loop.
-* Executed and tested the calculator agent.
-
-Output
-
-The agent receives mathematical requests and performs calculations using the calculator tool. The lab also demonstrates automatically opening the Windows Calculator and performing calculations.
-
-Exercise – Expanding the Agent with Multiple Tools
-
-Description
-
-This exercise extends the basic calculator agent by integrating multiple tools that allow the AI Agent to interact with the local computer environment.
-
-The agent can identify different types of user requests and select the appropriate tool to perform the requested operation.
-
-Tools Integrated
-
-* Date and Time Tool: Retrieves the current date and time.
-* Notepad Tool: Opens Windows Notepad and writes user-provided text.
-* File Search Tool: Searches for files by name or extension in a specified directory.
-* File Creation Tool: Creates text files with user-provided content.
-* System Information Tool: Retrieves operating system, processor, and memory information.
-
-Test Cases
-
-No.	User Request	Expected Operation
-1	Calculate 25 × 4	Perform calculation
-2	What is the date today?	Retrieve current date
-3	Open Notepad and write Hello Students	Open Notepad and enter text
-4	Find all PDF files in D:\MSC AI	Search for PDF files
-5	Create test.txt with Hello World	Create a text file
-6	Show my computer specifications	Retrieve system information
-
-Output
-
-The AI Agent identifies the user’s request, selects the relevant tool, executes the operation, and returns the result.
-
-Part B – Giving the AI Agent Memory
-
-Description
-
-This section introduces memory functionality that enables an AI Agent to remember useful information from previous conversations.
-
-A basic AI Agent without memory cannot reliably recall information from earlier interactions. By integrating SQLite, the agent can store and retrieve previously saved user information.
-
-The implementation demonstrates how memory improves conversation continuity and allows the agent to provide more context-aware responses.
-
-Tasks Implemented
-
-* Integrated SQLite for persistent information storage.
-* Implemented short-term conversation memory.
-* Implemented long-term memory storage.
-* Created a Memory Search Tool.
-* Integrated the Calculator Tool.
-* Enabled the agent to retrieve previously stored information.
-
-Output
-
-The implementation demonstrates:
-
-* Short-Term Memory.
-* Long-Term SQLite Memory.
-* Working Memory.
-* Memory Search Functionality.
-* Improved responses using previously stored information.
-
-Part C – RAG-Powered AI Agent
-
-Description
-
-This section extends the AI Agent by integrating Retrieval-Augmented Generation (RAG) with its existing tools.
-
-The agent can access a university knowledge base and retrieve relevant information from stored documents. It combines document retrieval with mathematical calculations and memory search to provide more useful responses.
-
-Available Tools
-
-* Calculator Tool: Performs mathematical calculations.
-* Memory Search Tool: Retrieves previously stored user information.
-* RAG Search Tool: Retrieves relevant information from a university knowledge base.
-
-Tasks Implemented
-
-* Integrated the existing university RAG system.
-* Connected the RAG Search Tool to the AI Agent.
-* Registered multiple tools with the agent.
-* Implemented tool selection based on user requests.
-* Retrieved information from university documents.
-* Generated answers using retrieved document context.
-
-Output
-
-The AI Agent can answer university-related questions by retrieving information from the knowledge base. The demonstrated output includes retrieved information and source document details such as the document name and page number.
-
-Part D – Integrating Google Calendar
-
-Description
-
-This section introduces Google Calendar integration to extend the AI Agent’s capabilities beyond local tools.
-
-The agent connects to the Google Calendar API using OAuth authentication and supports retrieving existing calendar events and creating new events through natural-language instructions.
-
-Tasks Implemented
-
-* Created a Google Cloud project.
-* Enabled the Google Calendar API.
-* Configured OAuth authentication.
-* Created OAuth credentials.
-* Connected Google Calendar to the AI Agent.
-* Configured calendar event retrieval.
-* Configured calendar event creation.
-* Tested calendar operations through the agent.
-
-Main Functionalities
-
-* Get Calendar Events: Retrieves existing calendar events and checks the user’s schedule.
-* Create Calendar Event: Creates new events in the user’s Google Calendar.
-
-Output
-
-The AI Agent can retrieve calendar events and create new calendar entries using natural-language requests. The lab demonstrates the configuration and execution of both calendar operations.
-
-⸻
-
-Additional Exercise – Intelligent University Assistant
-
-Description
-
-This additional exercise focuses on designing an intelligent university assistant capable of supporting students and university staff by automating repetitive administrative tasks.
-
-The proposed system uses a conversational interface through which users can submit requests using natural language. An AI Agent processes these requests and selects appropriate tools to retrieve information or perform specific operations.
-
-Retrieval-Augmented Generation (RAG) is used to access university knowledge and provide document-based answers, while Google Calendar integration supports schedule checking and event creation after user approval.
-
-The system is also designed to interact with Google Sheets for reading and updating student records, Google Docs for document generation, and Gmail for sending notifications.
-
-This exercise combines different AI technologies and external services into a unified intelligent assistant for university-related activities.
-
-Objective
-
-To design an integrated AI-powered university assistant that combines LLMs, RAG, AI Agents, external APIs, and workflow automation to simplify university-related administrative tasks.
-
-Technologies and Concepts
-
-* Python
-* Large Language Models
-* Retrieval-Augmented Generation
-* AI Agents
-* n8n
-* Google Calendar
-* Google Sheets
-* Google Docs
-* Gmail
-* APIs
-* OAuth Authentication
-* Workflow Automation
-* Agent Memory
-
-Proposed System Functionalities
-
-1. Conversational Interface: Receives requests through a chat interface.
-2. AI Agent: Understands user requests and selects appropriate tools.
-3. University Knowledge Retrieval: Uses RAG to retrieve relevant information from university documents.
-4. Calendar Management: Checks Google Calendar for available times and existing events.
-5. Event Creation: Creates calendar events after obtaining user approval.
-6. Student Record Management: Reads and updates student records using Google Sheets.
-7. Document Generation: Generates documents using Google Docs.
-8. Email Notifications: Sends notifications and messages through Gmail.
-
-Expected Output
-
-An intelligent university assistant capable of understanding natural-language requests, retrieving university information, managing calendar activities, interacting with student records, generating documents, and sending notifications through integrated services.
-
-Learning Outcomes
-
-* Understanding integrated AI assistant architectures.
-* Combining LLMs and RAG.
-* Applying AI Agent tool selection.
-* Integrating external APIs.
-* Automating administrative workflows.
-* Understanding OAuth authentication.
-* Exploring practical applications of AI in university environments.
-
-⸻
-
-Overall Learning Outcomes
-
-Through these practical laboratory exercises, the following technical skills and concepts are explored:
-
-1. Natural Language Processing
-
-* Text Preprocessing.
-* Tokenization.
-* Bag of Words.
-* TF-IDF.
-* Sentiment Analysis.
-* Text Feature Extraction.
-
-2. Machine Learning and Deep Learning
-
-* Classification Algorithms.
-* Model Training.
-* Training and Validation.
-* Loss Functions.
-* Backpropagation.
-* Model Evaluation.
-
-3. Transformer and LLM Development
-
-* Transformer Architecture.
-* Token and Positional Embeddings.
-* Multi-Head Self-Attention.
-* Next-Token Prediction.
-* Language Model Training.
-* Text Generation.
-* Perplexity.
-
-4. LLM Fine-Tuning
-
-* Parameter-Efficient Fine-Tuning.
-* LoRA.
-* QLoRA.
-* Quantization.
-* Supervised Fine-Tuning.
-* Model Comparison.
-
-5. Retrieval-Augmented Generation
-
-* Document Processing.
-* Text Chunking.
-* Embedding Generation.
-* Vector Databases.
-* Semantic Search.
-* Context-Based Answer Generation.
-* Advanced Retrieval Strategies.
-
-6. AI Agent Development
-
-* Tool Calling.
-* Agent Execution Loops.
-* Multiple Tool Integration.
-* Short-Term Memory.
-* Long-Term Memory.
-* SQLite Integration.
-* RAG-Powered Agents.
-
-7. Workflow Automation and API Integration
-
-* n8n.
-* Docker.
-* Google Calendar API.
-* OAuth Authentication.
-* External API Integration.
-* Automated Workflows.
-
-⸻
-
-Technologies and Tools
-
-The following technologies and frameworks are explored throughout the practical sessions.
-
-Category	Technologies
-Programming Language	Python
-Data Processing	Pandas, NumPy
-Natural Language Processing	NLTK, Scikit-learn
-Data Visualization	Matplotlib, Seaborn
-Deep Learning	PyTorch
-LLM Frameworks	Hugging Face Transformers, LangChain
-Fine-Tuning	PEFT, TRL, BitsAndBytes
-Local LLM Runtime	Ollama
-Language Models	Llama 3.2 3B, Qwen2.5, SmolLM2
-Embedding Models	Qwen3 Embedding 0.6B
-Vector Database	ChromaDB
-Web Applications	Streamlit, Gradio
-Database	SQLite
-Workflow Automation	n8n
-Containerization	Docker
-API Integration	Google Calendar API, OAuth
-
-⸻
-
-Conclusion
-
-These practical laboratory exercises provide hands-on experience in developing AI-powered applications, starting from traditional NLP and Machine Learning techniques and progressing towards advanced Generative AI systems.
-
-The exercises demonstrate how language models can be trained, fine-tuned, connected to external knowledge sources, and integrated with tools to perform real-world tasks.
+<p align="center">
+  <b>End of Practical Portfolio</b><br>
+  <sub>Large Language Models and Generative AI</sub>
+</p>

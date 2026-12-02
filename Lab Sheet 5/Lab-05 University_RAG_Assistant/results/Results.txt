@@ -1,6 +1,0 @@
-UNIVERSITY RAG ASSISTANT - RESULTS
-
-This file is updated automatically whenever the application answers a question.
-Each saved result includes the date and time, question, answer, and source PDF pages.
-
-No questions have been answered yet.

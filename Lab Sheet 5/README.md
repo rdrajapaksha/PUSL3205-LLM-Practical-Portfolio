@@ -160,6 +160,7 @@ The output should be:
 ChromaDB installed successfully
 ```
 
+![Manual answer quality](results/figures/02_manual_answer_quality.png)
 ### Step 12 – Save the installed dependency versions
 
 The lab sheet asks you to save the installed libraries. Run:
