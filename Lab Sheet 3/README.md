@@ -8,6 +8,20 @@ This project is a complete Python implementation of the supplied lab sheet. It l
 
 The project is intentionally configured to use a manageable subset of the dataset rather than attempting to download the entire TinyStories corpus. It automatically selects CUDA, Apple MPS, or CPU, depending on what is available.
 
+## Quick navigation
+- [Lab sheet](Lab%20sheet%203.pdf)
+- [Main implementation](Lab_3%20TinyTransformer/main.py)
+- [Configuration](Lab_3%20TinyTransformer/config.json)
+- [Model implementation package](Lab_3%20TinyTransformer/tiny_transformer_lab/)
+- [Interactive Gradio application](Lab_3%20TinyTransformer/chat_app.py)
+- [Dependencies](Lab_3%20TinyTransformer/requirements.txt)
+- [Optional UI dependencies](Lab_3%20TinyTransformer/requirements-chat.txt)
+- [Test file](Lab_3%20TinyTransformer/tests/test_model.py)
+- [Results documentation](Lab_3%20TinyTransformer/Results/README.md)
+- [Experiment comparison](Lab_3%20TinyTransformer/Results/experiment_comparison.csv)
+- [Training history](Lab_3%20TinyTransformer/Results/training_history.csv)
+- [Generated samples](Lab_3%20TinyTransformer/Results/generated_stories.txt)
+
 ## Project structure
 
 ```text
@@ -258,6 +272,13 @@ To check whether the saved models could be reused, I reconstructed each model an
 | Improved | 3,270,233 | PASS | PASS | PASS |
 | Revised | 3,271,772 | PASS | PASS | PASS |
 
+## Visual evidence
+- [StoryForge interface](Lab_3%20TinyTransformer/screenshots/storyforge_interface.png)
+- [Story generation output](Lab_3%20TinyTransformer/screenshots/storyforge_generation.png)
+- [Revised interface](Lab_3%20TinyTransformer/screenshots/storyforge_revised_interface.png)
+- [Revised generation](Lab_3%20TinyTransformer/screenshots/storyforge_revised_generation.png)
+- [Validation-loss experiment](Lab_3%20TinyTransformer/screenshots/experiment_validation_loss.png)
+- [Training performance](Lab_3%20TinyTransformer/screenshots/revised_training_performance.png)
 
 ## 10. Observations and Challenges
 
