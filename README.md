@@ -85,7 +85,7 @@ Although Bag of Words with Logistic Regression achieved a slightly higher test a
 
 The experiment highlighted the importance of preventing data leakage and following appropriate model-selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
 
-**Resources:** [Laboratory Report](./Lab%20Sheet%201/README.md) · [Notebook](./Lab%20Sheet%201/notebook/Lab01_Sentiment_Analysis.ipynb) · [Experimental Results](./Lab%20Sheet%201/results/)
+**Resources:** [Laboratory Report](./Lab%20Sheet%201/README.md) · [Notebook](./Lab%20Sheet%201/Notebook/sentiment_analysis.ipynb) · [Experimental Results](./Lab%20Sheet%201/Results/)
 ---
 
 ### Lab 02 — LLMs in Everyday Life
@@ -97,14 +97,14 @@ FocusMate was developed as a collaborative product-design concept addressing dis
 The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant. The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
 <p align="center">
-  <img src="Lab%20Sheet%202/Screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
+  <img src="Lab%20Sheet%202/ScreenShots/FocusMate%System%Architecture%Infographic.png" alt="FocusMate proposed system overview" width="720">
 </p>
 
 An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
 
 FocusMate represents a **proposed AI product concept**, rather than a fully implemented application.
 
-**Resources:** [Laboratory Report](Lab%20Sheet%202/README.md) · [Group Activity](Lab%20Sheet%202/group-activity/) · [System Architecture](Lab%20Sheet%202/screenshots/focusmate-system-architecture.png)
+**Resources:** [Laboratory Report](Lab%20Sheet%202/README.md) · [Group Activity](Lab%20Sheet%202/group-activity/) · [System Architecture](Lab%20Sheet%202/ScreenShots/FocusMate%System%Architecture%Infographic.png)
 
 ---
 
@@ -133,14 +133,14 @@ Three model versions were developed to investigate model configuration, sequence
 | Training-target coverage | 100% |
 
 <p align="center">
-  <img src="Lab%20Sheet%203/results/revised_training_performance.png" alt="Revised Transformer training and validation performance" width="720">
+  <img src="Lab%20Sheet%203/Results/experiments_val_loss.png" alt="Revised Transformer training and validation performance" width="720">
 </p>
 
 The revised model retained all eligible training targets and introduced explicit story-boundary modelling. Model selection considered sequence coverage and EOS-based generation capabilities, rather than assuming that one model was superior under every evaluation condition.
 
 All three saved model checkpoints passed strict loading, vocabulary-consistency, and inference verification.
 
-**Resources:** [Laboratory Report](Lab%20Sheet%203/README.md) · [Notebook](Lab%20Sheet%203/notebooks/Lab03_Tiny_Transformer.ipynb) · [Experimental Results](Lab%20Sheet%203/results/) · [Application Interface](Lab%20Sheet%203/results/storyforge_revised_interface.png)
+**Resources:** [Laboratory Report](Lab%20Sheet%203/README.md) · [Notebook](Lab%20Sheet%203/Notebooks/Tiny_Transformer.ipynb) · [Experimental Results](Lab%20Sheet%203/results/) · [Application Interface](Lab%20Sheet%203/Results/experiments_val_loss.png)
 
 ---
 
@@ -169,7 +169,7 @@ Both fine-tuned models demonstrated improvements on selected questions, but fact
 
 The experiment demonstrated that lower validation loss does not necessarily translate into reliable factual responses. It also motivated the investigation of Retrieval-Augmented Generation in the following laboratory.
 
-**Resources:** [Laboratory Report](Lab%20Sheet%204/README.md) · [Notebook](Lab%20Sheet%204/notebooks/Lab04_ByteNova_Fine_Tuning.ipynb) · [Final Evaluation](Lab%20Sheet%204/results/evaluation/reviewed/final_model_metrics.csv) · [Fresh Evaluation](Lab%20Sheet%204/results/fresh_evaluation/fresh_model_metrics.csv)
+**Resources:** [Laboratory Report](Lab%20Sheet%204/README.md) · [Notebook](Lab%20Sheet%204/notebooks/ByteNova_Fine_Tuning.ipynb) · [Final Evaluation](Lab%20Sheet%204/results/evaluation/reviewed/final_model_metrics.csv) · [Fresh Evaluation](Lab%20Sheet%204/results/fresh_evaluation/fresh_model_metrics.csv)
 
 ---
 
