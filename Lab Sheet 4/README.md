@@ -4,6 +4,19 @@
 
 # Lab 04 -- Fine-Tuning an LLM using LoRA-
 
+## Files
+- [Lab sheet](Lab%20sheet%204.pdf)
+- [Main notebook](NoteBook/PUSL3205_Lab04_LoRA_QLoRA.ipynb)
+- [Dataset CSV](NoteBook/Dataset.csv)
+- [Training/validation loss plot](Results/figures/training_validation_loss.png)
+- [Training history](Results/fine_tuned/training_history.csv)
+- [Fine-tuned responses](Results/fine_tuned/fine_tuned_responses.csv)
+- [Baseline responses](Results/baseline/baseline_responses.csv)
+- [Model comparison](Results/evaluation/model_response_comparison.csv)
+- [Overall metrics](Results/evaluation/overall_model_metrics.csv)
+- [Reviewed final metrics](Results/evaluation/reviewed/final_model_metrics.csv)
+- [Fresh evaluation metrics](Results/fresh_evaluation/fresh_model_metrics.csv)
+- 
 ## 1. Laboratory Session
 
 ## Project Overview
@@ -22,16 +35,6 @@ The assistant focuses on product information, pricing, delivery, payments, warra
 | Hardware | NVIDIA RTX 4060 Laptop GPU |
 | Environment | Local GPU – Windows |
 
-## Quick Navigation
-
-- [Main Notebook](notebooks/Lab04_ByteNova_Fine_Tuning.ipynb)
-- [Reviewed Dataset](data/processed/bytenova_qa_dataset_reviewed.csv)
-- [Final Evaluation Results](results/evaluation/reviewed/final_model_metrics.csv)
-- [Fresh Evaluation Results](results/fresh_evaluation/fresh_model_metrics.csv)
-- [Practical Evidence](#6-practical-evidence)
-- [Environment and Reproduction](#7-environment-and-reproduction)
-
----
 
 ## 1. Objectives and Laboratory Task Coverage
 
@@ -98,20 +101,6 @@ The preparation process included:
 
 Although these checks reduced potential leakage, complete semantic independence between partitions cannot be guaranteed.
 
-### 2.4 Dataset Resources
-
-| Resource | File |
-|---|---|
-| Business Knowledge Base | [View JSON](data/raw/bytenova_knowledge_base.json) |
-| Product Catalogue | [View CSV](data/raw/bytenova_product_catalogue.csv) |
-| Original Dataset | [View Dataset](data/raw/bytenova_qa_dataset.csv) |
-| Reviewed Dataset | [View Dataset](data/processed/bytenova_qa_dataset_reviewed.csv) |
-| Training Set | [View CSV](data/processed/bytenova_train.csv) |
-| Validation Set | [View CSV](data/processed/bytenova_validation.csv) |
-| Test Set | [View CSV](data/processed/bytenova_test.csv) |
-| Split Manifest | [View CSV](data/processed/bytenova_split_manifest.csv) |
-| Dataset Guidelines | [View Documentation](docs/dataset_guidelines.md) |
-
 ---
 
 ## 3. Fine-Tuning Methodology
@@ -176,8 +165,6 @@ Experiment 02 completed ten epochs. However, its validation loss increased after
 
 ### 4.2 Training and Validation Loss
 
-![Experiment 01 Training and Validation Loss](results/figures/training_validation_loss.png)
-
 Experiment 02 achieved a lower best validation loss than Experiment 01. However, several experimental settings changed, meaning that the improvement cannot be attributed solely to the additional LoRA target modules.
 
 ### 4.3 Pilot Experiment
@@ -185,15 +172,6 @@ Experiment 02 achieved a lower best validation loss than Experiment 01. However,
 A separate pilot experiment was conducted using 12 training examples.
 
 The model achieved exact matches on all 12 examples. This demonstrated its ability to memorise the selected training examples rather than establish reliable generalisation.
-
-### 4.4 Training Evidence
-
-| Resource | File |
-|---|---|
-| Experiment 01 Training History | [View CSV](results/fine_tuned/training_history.csv) |
-| Experiment 02 Training History | [View CSV](results/experiment_02/training_history.csv) |
-| Experiment 02 Training Summary | [View JSON](results/experiment_02/training_summary.json) |
-| Pilot Experiment Responses | [View CSV](results/experiment_02/pilot_responses.csv) |
 
 ---
 
@@ -323,23 +301,15 @@ Both model adapters were successfully reloaded and tested using separate inferen
 Successful adapter loading confirms technical usability but does not establish factual correctness.
 
 ### 5.8 Evaluation Resources
-
-| Resource | File |
-|---|---|
-| Original Model Responses | [View CSV](results/baseline/baseline_responses.csv) |
-| Experiment 01 Responses | [View CSV](results/fine_tuned/fine_tuned_responses.csv) |
-| Experiment 02 Responses | [View CSV](results/experiment_02/improved_model_responses.csv) |
-| Revised Assessment | [View CSV](results/evaluation/reviewed/ByteNova_assessment_review.csv) |
-| Assessment Revision Audit | [View CSV](results/evaluation/reviewed/assessment_revision_audit.csv) |
-| Student Review Audit | [View CSV](results/evaluation/reviewed/student_review_audit.csv) |
-| Final Response Assessment | [View CSV](results/evaluation/reviewed/final_response_assessment.csv) |
-| Final Model Metrics | [View CSV](results/evaluation/reviewed/final_model_metrics.csv) |
-| Seen and Unseen Metrics | [View CSV](results/evaluation/reviewed/final_seen_unseen_metrics.csv) |
-| Fresh Evaluation Questions | [View CSV](data/processed/bytenova_fresh_evaluation.csv) |
-| Fresh Response Comparison | [View CSV](results/fresh_evaluation/fresh_response_comparison.csv) |
-| Fresh Response Assessment | [View CSV](results/fresh_evaluation/fresh_response_assessment.csv) |
-| Fresh Evaluation Metrics | [View CSV](results/fresh_evaluation/fresh_model_metrics.csv) |
-| Fresh Evaluation Script | [View Python Script](docs/fresh_evaluation.py) |
+## Evidence gallery
+- [Dataset loading](ScreenShots/01_TinyStories_Dataset_Loading.png)
+- [GPU and QLoRA configuration](ScreenShots/02_GPU_And_QLoRA_Configuration.png)
+- [Tokenizer setup](ScreenShots/03_Qwen_Tokenizer_Setup.png)
+- [Dataset formatting and split](ScreenShots/04_Chat_Dataset_Formatting_And_Split.png)
+- [Base model loading](ScreenShots/05_Base_Model_Loading.png)
+- [Trainer/tokenisation setup](ScreenShots/06_SFTTrainer_Tokenization_And_Setup.png)
+- [Training results and metrics](ScreenShots/07_QLoRA_Training_Results_And_Metrics.png)
+- [Training/validation loss](ScreenShots/training_validation_loss.png)
 
 Earlier assessment tables and figures are retained as historical evidence. The final metrics files contain the latest scoring results.
 
@@ -347,21 +317,7 @@ Earlier assessment tables and figures are retained as historical evidence. The f
 
 ## 6. Practical Evidence
 
-The following screenshots document the practical implementation and verification process.
-
-### GPU Environment
-
-![GPU Environment Verification](screenshots/01_gpu_environment.png)
-
-### Additional Evidence
-
-| Practical Activity | Evidence |
-|---|---|
-| GPU Environment Verification | [View Screenshot](screenshots/01_gpu_environment.png) |
-| Dataset Partition Verification | [View Screenshot](screenshots/02_dataset_partition.png) |
-| QLoRA Training | [View Screenshot](screenshots/03_qlora_training.png) |
-| Fresh Evaluation | [View Screenshot](screenshots/04_fresh_evaluation.png) |
-| Model Adapter Verification | [View Screenshot](screenshots/experiment_02_adapter_verification.png) |
+The following screenshots document the practical implementation and verification process.|
 
 ---
 
@@ -424,8 +380,6 @@ python -m ipykernel install --user --name pusl3205-lab04 --display-name "Python 
 ```
 
 Download the [Qwen2.5-0.5B-Instruct base model](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) into the local Hugging Face cache before using local-only model loading.
-
-Open the [main notebook](notebooks/Lab04_ByteNova_Fine_Tuning.ipynb) using the registered kernel.
 
 ### 7.4 Reproduction Notes
 
