@@ -43,16 +43,16 @@ The laboratory activities follow a structured progression from fundamental machi
 
 ## 3. Laboratory Portfolio
 
-The following table provides a quick route to the documentation for each laboratory.
+The following table provides direct access to the documentation for each laboratory.
 
 | Lab | Topic | Project or Activity | Documentation |
 |---|---|---|---|
-| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](Lab Sheet 1/README.md) |
-| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](Lab Sheet 2/README.md) |
-| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](Lab Sheet 3/README.md) |
-| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](Lab Sheet 4/README.md) |
-| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](Lab Sheet 5/README.md) |
-| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](Lab Sheet 6/README.md) |
+| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](./Lab%20Sheet%201/README.md) |
+| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](./Lab%20Sheet%202/README.md) |
+| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](./Lab%20Sheet%203/README.md) |
+| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](./Lab%20Sheet%204/README.md) |
+| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](./Lab%20Sheet%205/README.md) |
+| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](./Lab%20Sheet%206/README.md) |
 
 ### Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
@@ -76,13 +76,16 @@ I implemented four classification pipelines by combining Bag of Words and TF-IDF
 Although Bag of Words with Logistic Regression achieved a slightly higher test accuracy of 85.19%, TF-IDF with Linear SVM was retained because model selection was based on cross-validation performance rather than test-set results.
 
 <p align="center">
-  <img src="Lab Sheet 1/Screenshot/11.png" alt="Sentiment classification model comparison" width="720">
+  <img
+    src="./Lab%20Sheet%201/Screenshot/11.png"
+    alt="Sentiment Classification Model Comparison"
+    width="720"
+  >
 </p>
 
 The experiment highlighted the importance of preventing data leakage and following appropriate model-selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
 
-**Resources:** [Laboratory Report](Lab Sheet 1/README.md) · [Notebook](Lab Sheet 1/notebook/Lab01_Sentiment_Analysis.ipynb) · [Experimental Results](Lab Sheet 1/results/)
-
+**Resources:** [Laboratory Report](./Lab%20Sheet%201/README.md) · [Notebook](./Lab%20Sheet%201/notebook/Lab01_Sentiment_Analysis.ipynb) · [Experimental Results](./Lab%20Sheet%201/results/)
 ---
 
 ### Lab 02 — LLMs in Everyday Life
@@ -94,14 +97,14 @@ FocusMate was developed as a collaborative product-design concept addressing dis
 The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant. The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
 <p align="center">
-  <img src="Lab-02-LLM-Everyday-Life/screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
+  <img src="Lab%20Sheet%202/screenshots/focusmate-system-overview.png" alt="FocusMate proposed system overview" width="720">
 </p>
 
 An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
 
 FocusMate represents a **proposed AI product concept**, rather than a fully implemented application.
 
-**Resources:** [Laboratory Report](Lab-02-LLM-Everyday-Life/README.md) · [Group Activity](Lab-02-LLM-Everyday-Life/group-activity/) · [System Architecture](Lab-02-LLM-Everyday-Life/screenshots/focusmate-system-architecture.png)
+**Resources:** [Laboratory Report](Lab%20Sheet%202/README.md) · [Group Activity](Lab%20Sheet%202/group-activity/) · [System Architecture](Lab%20Sheet%202/screenshots/focusmate-system-architecture.png)
 
 ---
 
@@ -130,14 +133,14 @@ Three model versions were developed to investigate model configuration, sequence
 | Training-target coverage | 100% |
 
 <p align="center">
-  <img src="Lab-03-Tiny-Transformer/results/revised_training_performance.png" alt="Revised Transformer training and validation performance" width="720">
+  <img src="Lab%20Sheet%203/results/revised_training_performance.png" alt="Revised Transformer training and validation performance" width="720">
 </p>
 
 The revised model retained all eligible training targets and introduced explicit story-boundary modelling. Model selection considered sequence coverage and EOS-based generation capabilities, rather than assuming that one model was superior under every evaluation condition.
 
 All three saved model checkpoints passed strict loading, vocabulary-consistency, and inference verification.
 
-**Resources:** [Laboratory Report](Lab-03-Tiny-Transformer/README.md) · [Notebook](Lab-03-Tiny-Transformer/notebooks/Lab03_Tiny_Transformer.ipynb) · [Experimental Results](Lab-03-Tiny-Transformer/results/) · [Application Interface](Lab-03-Tiny-Transformer/results/storyforge_revised_interface.png)
+**Resources:** [Laboratory Report](Lab%20Sheet%203/README.md) · [Notebook](Lab%20Sheet%203/notebooks/Lab03_Tiny_Transformer.ipynb) · [Experimental Results](Lab%20Sheet%203/results/) · [Application Interface](Lab%20Sheet%203/results/storyforge_revised_interface.png)
 
 ---
 
@@ -166,7 +169,7 @@ Both fine-tuned models demonstrated improvements on selected questions, but fact
 
 The experiment demonstrated that lower validation loss does not necessarily translate into reliable factual responses. It also motivated the investigation of Retrieval-Augmented Generation in the following laboratory.
 
-**Resources:** [Laboratory Report](Lab-04-Fine-Tune/README.md) · [Notebook](Lab-04-Fine-Tune/notebooks/Lab04_ByteNova_Fine_Tuning.ipynb) · [Final Evaluation](Lab-04-Fine-Tune/results/evaluation/reviewed/final_model_metrics.csv) · [Fresh Evaluation](Lab-04-Fine-Tune/results/fresh_evaluation/fresh_model_metrics.csv)
+**Resources:** [Laboratory Report](Lab%20Sheet%204/README.md) · [Notebook](Lab%20Sheet%204/notebooks/Lab04_ByteNova_Fine_Tuning.ipynb) · [Final Evaluation](Lab%20Sheet%204/results/evaluation/reviewed/final_model_metrics.csv) · [Fresh Evaluation](Lab%20Sheet%204/results/fresh_evaluation/fresh_model_metrics.csv)
 
 ---
 
@@ -193,14 +196,14 @@ The original pipeline was compared with alternative generation approaches using 
 | Mean response time | 1.66 s | 1.53 s |
 
 <p align="center">
-  <img src="Lab-05-RAG-Pipeline/results/figures/03_rag_approach_comparison.png" alt="Comparison of original and structured RAG approaches" width="720">
+  <img src="Lab%20Sheet%205/results/figures/03_rag_approach_comparison.png" alt="Comparison of original and structured RAG approaches" width="720">
 </p>
 
 The original pipeline was retained because the alternative generation approaches did not consistently improve aggregate development results.
 
 Although the held-out evaluation achieved strong results, its small sample size, shared source documents, and lack of independent assessment limit the conclusions that can be drawn. A citation mismatch also demonstrated that factual correctness and citation reliability must be evaluated separately.
 
-**Resources:** [Laboratory Report](Lab-05-RAG-Pipeline/README.md) · [Notebook](Lab-05-RAG-Pipeline/notebooks/Lab05_RAG_Pipeline.ipynb) · [System Architecture](Lab-05-RAG-Pipeline/docs/system_architecture.md) · [Evaluation Results](Lab-05-RAG-Pipeline/results/evaluation/)
+**Resources:** [Laboratory Report](Lab%20Sheet%205/README.md) · [Notebook](Lab%20Sheet%205/notebooks/Lab05_RAG_Pipeline.ipynb) · [System Architecture](Lab%20Sheet%205/docs/system_architecture.md) · [Evaluation Results](Lab%20Sheet%205/results/evaluation/)
 
 ---
 
@@ -228,7 +231,7 @@ The Python and n8n components were evaluated through separate demonstrations. Th
 
 This laboratory demonstrated that reliable agent development requires more than connecting a language model to tools. Input validation, appropriate permissions, memory management, error handling, and human oversight are equally important.
 
-**Resources:** [Laboratory Report](Lab-06-AI-Agents/README.md) · [Final Exercise](Lab-06-AI-Agents/docs/final_exercise.md) · [Workflow Exports](Lab-06-AI-Agents/workflows/) · [Verification Results](Lab-06-AI-Agents/results/)
+**Resources:** [Laboratory Report](Lab-06-AI-Agents/README.md) · [Final Exercise](Lab%20Sheet%206/docs/final_exercise.md) · [Workflow Exports](Lab%20Sheet%206/workflows/) · [Verification Results](Lab%20Sheet%206/results/)
 
 ## 4. Technical Competencies
 
@@ -306,7 +309,6 @@ PUSL3205-LLM-Practical-Portfolio/
 |-- Lab-05-RAG-Pipeline/
 |-- Lab-06-AI-Agents/
 |
-|-- requirements/
 `-- .gitignore
 ```
 
