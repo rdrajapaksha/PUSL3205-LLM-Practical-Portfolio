@@ -1,335 +1,490 @@
-# Large Language Models and Generative AI — Practical Portfolio
-
-**Student:** Ravindu Rajapaksha  
-**Student ID:** 10965292  
-**Module:** PUSL3205 – Large Language Models and Generative AI  
-**Portfolio:** Practical Laboratory Portfolio
-
----
-
-## Table of Contents
-
-- [1. Portfolio Overview](#1-portfolio-overview)
-- [2. Learning Progression](#2-learning-progression)
-- [3. Laboratory Portfolio](#3-laboratory-portfolio)
-  - [Lab 01 — Traditional Machine Learning](#lab-01--sentiment-analysis-using-traditional-machine-learning)
-  - [Lab 02 — LLMs in Everyday Life](#lab-02--llms-in-everyday-life)
-  - [Lab 03 — Tiny Transformer](#lab-03--developing-a-tiny-transformer)
-  - [Lab 04 — Parameter-Efficient Fine-Tuning](#lab-04--parameter-efficient-fine-tuning)
-  - [Lab 05 — Retrieval-Augmented Generation](#lab-05--retrieval-augmented-generation)
-  - [Lab 06 — AI Agents and Workflow Automation](#lab-06--ai-agents-and-workflow-automation)
-- [4. Technical Competencies](#4-technical-competencies)
-- [5. Critical Evaluation Across the Portfolio](#5-critical-evaluation-across-the-portfolio)
-- [6. Technologies and Development Environment](#6-technologies-and-development-environment)
-- [7. Repository Organisation](#7-repository-organisation)
-- [8. Reproducibility](#8-reproducibility)
-- [9. Responsible AI and Professional Practice](#9-responsible-ai-and-professional-practice)
-- [10. Final Reflection](#10-final-reflection)
-
----
-
-## 1. Portfolio Overview
-
-This portfolio documents my practical work completed throughout the **Large Language Models and Generative AI** module. It demonstrates my learning journey from traditional machine learning approaches for natural language processing to advanced generative AI techniques, including Transformer-based language modelling, parameter-efficient fine-tuning, Retrieval-Augmented Generation (RAG), and AI agent development.
-
-Each laboratory combines theoretical knowledge with practical implementation, experimentation, and evaluation. The portfolio brings together individual laboratory documentation, source code, Jupyter notebooks, experimental results, visual evidence, and critical reflections.
-
-Beyond documenting successful implementations, I have considered the limitations of each approach, the reliability of experimental findings, and the importance of developing responsible and trustworthy AI applications. Where a laboratory produced a proposed design rather than a fully implemented system, that distinction is stated explicitly.
-
-## 2. Learning Progression
-
-The laboratory activities follow a structured progression from fundamental machine learning concepts towards advanced generative AI systems and intelligent automation.
-
-
-## 3. Laboratory Portfolio
-
-The following table provides direct access to the documentation for each laboratory.
-
-| Lab | Topic | Project or Activity | Documentation |
-|---|---|---|---|
-| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](./Lab%20Sheet%201/README.md) |
-| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](./Lab%20Sheet%202/README.md) |
-| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](./Lab%20Sheet%203/README.md) |
-| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](./Lab%20Sheet%204/README.md) |
-| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](./Lab%20Sheet%205/README.md) |
-| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](./Lab%20Sheet%206/README.md) |
-
-### Lab 01 — Sentiment Analysis Using Traditional Machine Learning
-
-This laboratory established the foundations of Natural Language Processing (NLP) through binary sentiment classification using the UCI Sentiment Labelled Sentences dataset.
-
-I implemented four classification pipelines by combining Bag of Words and TF-IDF feature extraction with Logistic Regression and Linear Support Vector Machines. The implementation included dataset validation, duplicate removal, text preprocessing, exploratory data analysis, stratified splitting, cross-validation, and independent test evaluation.
-
-**Key experimental results**
-
-| Metric | Result |
-|---|---:|
-| Original dataset | 3,000 reviews |
-| Cleaned dataset | 2,970 reviews |
-| Training samples | 2,376 |
-| Test samples | 594 |
-| Selected model | TF-IDF + Linear SVM |
-| Mean cross-validation macro F1 | 80.67% |
-| Selected model test accuracy | 85.02% |
-| Selected model test macro F1 | 85.02% |
-
-Although Bag of Words with Logistic Regression achieved a slightly higher test accuracy of 85.19%, TF-IDF with Linear SVM was retained because model selection was based on cross-validation performance rather than test-set results.
+<h1 align="center">PUSL3205 — Large Language Models &amp; Generative AI</h1>
+<h3 align="center">Practical Learning Portfolio | Academic Year 2026/27</h3>
 
 <p align="center">
-  <img
-    src="./Lab%20Sheet%201/Screenshots/11.png"
-    alt="Sentiment Classification Model Comparison"
-    width="720"
-  >
+  <img src="https://img.shields.io/badge/Module-PUSL3205-183B66?style=for-the-badge" alt="Module PUSL3205">
+  <img src="https://img.shields.io/badge/Portfolio-6_Labs-2563EB?style=for-the-badge" alt="Six laboratory activities">
+  <img src="https://img.shields.io/badge/Focus-NLP_%7C_Transformers_%7C_RAG_%7C_Agents-0F766E?style=for-the-badge" alt="Portfolio topics">
 </p>
-
-The experiment highlighted the importance of preventing data leakage and following appropriate model-selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
-
----
-
-### Lab 02 — LLMs in Everyday Life
-
-#### FocusMate: AI-Powered Student Productivity Concept
-
-FocusMate was developed as a collaborative product-design concept addressing distractions and productivity challenges experienced by students.
-
-The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant. The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
 <p align="center">
-  <img src="Lab%20Sheet%202/ScreenShots/FocusMate System Architecture Infographic.png" alt="FocusMate proposed system overview" width="720">
+  <strong>Student:</strong> Ravindu Rajapaksha &nbsp; | &nbsp;
+  <strong>Student ID:</strong> 10965292
 </p>
 
-An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
-
-FocusMate represents a **proposed AI product concept**, rather than a fully implemented application.
-
-
 ---
 
-### Lab 03 — Developing a Tiny Transformer
+## Welcome to the portfolio
 
-#### StoryForge AI: Character-Level Story Generation
+This repository brings together the practical activities, implementation files, Jupyter notebooks, experiments, results, screenshots, and reflections prepared for **PUSL3205 — Large Language Models and Generative AI**.
 
-In this laboratory, I implemented and trained a small autoregressive Transformer language model using subsets of the TinyStories dataset.
+The portfolio follows a learning journey from traditional Natural Language Processing (NLP) and machine-learning classification to Transformer language modelling, parameter-efficient fine-tuning, Retrieval-Augmented Generation (RAG), and tool-using AI agents. It records both the work carried out and the important limitations observed during experimentation.
 
-The architecture incorporates token embeddings, positional embeddings, masked multi-head self-attention, feed-forward networks, residual connections, and layer normalisation.
+The sections below provide a detailed overview of the laboratory sheets and explain how the supplied work relates to each activity. Use the individual laboratory READMEs for the complete setup instructions, file-level explanations, and evidence.
 
-Three model versions were developed to investigate model configuration, sequence preparation, training strategies, and evaluation protocols. The final revised model was integrated into a Gradio application for interactive story generation.
+## Quick navigation
 
-**Final revised model — experimental results**
-
-| Metric | Result |
-|---|---:|
-| Training stories | 15,000 |
-| Trainable parameters | 3,271,772 |
-| Transformer layers | 4 |
-| Attention heads | 8 |
-| Context length | 256 |
-| Completed epochs | 30 |
-| Final validation loss | 0.658917 |
-| Final validation perplexity | 1.932699 |
-| Training-target coverage | 100% |
-
-
-The revised model retained all eligible training targets and introduced explicit story-boundary modelling. Model selection considered sequence coverage and EOS-based generation capabilities, rather than assuming that one model was superior under every evaluation condition.
-
-All three saved model checkpoints passed strict loading, vocabulary-consistency, and inference verification.
-
----
-
-### Lab 04 — Parameter-Efficient Fine-Tuning
-
-#### ByteNova: Computer Shop Customer Support Assistant
-
-ByteNova investigates the use of parameter-efficient fine-tuning to adapt a small instruction-tuned language model to a fictional computer shop's customer-support requirements.
-
-I prepared a domain-specific dataset containing 120 question-and-answer pairs across ten categories and conducted two QLoRA experiments using Qwen2.5-0.5B-Instruct with 4-bit NF4 quantisation.
-
-The implementation included group-aware dataset partitioning, supervised fine-tuning, validation-based checkpoint selection, response evaluation, and adapter verification.
-
-**Experimental comparison**
-
-| Metric | Original | Experiment 01 | Experiment 02 |
-|---|---:|---:|---:|
-| Best validation loss | — | 1.5580 | 1.4339 |
-| Strict factual accuracy (28 questions) | 7.14% | 10.71% | 14.29% |
-| Held-out accuracy (18 questions) | 0.00% | 5.56% | 5.56% |
-| Fresh evaluation accuracy (12 questions) | 16.67% | 41.67% | 41.67% |
-
-The response assessments were AI-assisted, with limited personal student review of selected factual-correctness scores in the main evaluation. Consequently, the results should not be interpreted as an independent human evaluation.
-
-Both fine-tuned models demonstrated improvements on selected questions, but factual errors, unsupported claims, and limited generalisation remained significant concerns.
-
-The experiment demonstrated that lower validation loss does not necessarily translate into reliable factual responses. It also motivated the investigation of Retrieval-Augmented Generation in the following laboratory.
-
----
-
-### Lab 05 — Retrieval-Augmented Generation
-
-#### UniGuide AI: Intelligent University Knowledge Assistant
-
-UniGuide AI is a locally executed Retrieval-Augmented Generation (RAG) application designed to answer university-related questions using information retrieved from university PDF documents.
-
-The system integrates Llama 3.2 3B, Qwen3 embeddings, LangChain, ChromaDB, and Streamlit. The implementation includes document ingestion, metadata-aware chunking, semantic retrieval, evidence-grounded generation, source references, abstention, document management, and response logging.
-
-The original pipeline was compared with alternative generation approaches using a 20-question development benchmark. A separate eight-question held-out evaluation was subsequently conducted.
-
-**Evaluation summary**
-
-| Metric | Development | Held-out |
-|---|---:|---:|
-| Evaluation questions | 20 | 8 |
-| Retrieval page recall | 100.00% | 100.00% |
-| Citation page recall | 68.75% | 91.67% |
-| Abstention decision accuracy | 75.00% | 100.00% |
-| Unsupported question rejection | 100.00% | 100.00% |
-| Mean factual correctness | 64.58% | 100.00% |
-| Mean response time | 1.66 s | 1.53 s |
-
-
-The original pipeline was retained because the alternative generation approaches did not consistently improve aggregate development results.
-
-Although the held-out evaluation achieved strong results, its small sample size, shared source documents, and lack of independent assessment limit the conclusions that can be drawn. A citation mismatch also demonstrated that factual correctness and citation reliability must be evaluated separately.
-
----
-
-### Lab 06 — AI Agents and Workflow Automation
-
-#### Cognivex AI: Intelligent University Assistant
-
-Cognivex AI extends language model capabilities through tool calling, persistent memory, document retrieval, and external service integration.
-
-The project was developed progressively using Python-based agents and an n8n automation workflow supported by a locally executed Ollama language model.
-
-| Component | Implementation |
+| Section | What you will find |
 |---|---|
-| Part A | Calculator and multi-tool agents, including Windows desktop automation |
-| Part B | SQLite-based persistent conversation memory |
-| Part C | Integration with the Lab 05 university RAG pipeline |
-| Part D | Google Calendar retrieval, availability checking, and approved event creation |
-| Part E | n8n workflow automation and Google Workspace integration |
+| [Lab 01 — Sentiment Analysis](#lab-01--sentiment-analysis-using-traditional-machine-learning) | Text cleaning, BOW, TF-IDF, classifiers and evaluation |
+| [Lab 02 — FocusMate](#lab-02--llms-in-everyday-life-focusmate) | Group product-design task and AI system concept |
+| [Lab 03 — Tiny Transformer](#lab-03--developing-a-tiny-transformer-language-model) | Character-level next-token prediction and generation |
+| [Lab 04 — LoRA / QLoRA](#lab-04--fine-tuning-an-llm-using-lora--qlora) | Domain adaptation and base-versus-fine-tuned evaluation |
+| [Lab 05 — University RAG](#lab-05--retrieval-augmented-generation-university-knowledge-assistant) | Multiple-PDF RAG system and advanced RAG design task |
+| [Lab 06 — AI Agents](#lab-06--tool-using-ai-agents-and-workflow-automation) | Tools, memory, RAG, Calendar and university assistant |
+| [Technical skills](#technical-skills-developed) | Tools and concepts practised |
+| [Evidence and reproducibility](#evidence-reproducibility-and-limitations) | Screenshots, saved results and environment notes |
 
-The final n8n workflow contains 14 nodes and demonstrates calendar operations, student-record retrieval and updates, document creation, and email notifications.
+---
 
-Human approval was incorporated before selected external actions, while the Python calendar implementation includes explicit conflict checking.
+## Portfolio at a glance
 
-The Python and n8n components were evaluated through separate demonstrations. The final n8n workflow does not directly integrate the Python RAG pipeline or its explicit calendar conflict-checking logic.
+The six activities cover different stages in the development of language-based AI systems.
 
-This laboratory demonstrated that reliable agent development requires more than connecting a language model to tools. Input validation, appropriate permissions, memory management, error handling, and human oversight are equally important.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%201/README.md">
+      <h3>01 · Traditional NLP</h3>
+      <p>Prepare labelled review text, explore sentiment patterns, represent text with BOW and TF-IDF, train classifiers, and evaluate predictions.</p>
+      <p><a href="Lab%20Sheet%201/README.md">Open Lab 01 documentation →</a> · <a href="Lab%20Sheet%201/Lab%20sheet%201.pdf">Original lab sheet (PDF)</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%202/README.md">
+      <h3>02 · AI Product Design</h3>
+      <p>Use an LLM as a product-development partner to turn an everyday student challenge into a proposed AI product concept.</p>
+      <p><a href="Lab%20Sheet%202/README.md">Open Lab 02 documentation →</a> · <a href="Lab%20Sheet%202/Lab%20sheet%202.pdf">Original lab sheet (PDF)</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%203/README.md">
+      <h3>03 · Tiny Transformer</h3>
+      <p>Build a small autoregressive Transformer, train it to predict the next character, monitor loss, and generate story continuations.</p>
+      <p><a href="Lab%20Sheet%203/README.md">Open Lab 03 documentation →</a> · <a href="Lab%20Sheet%203/Lab%20sheet%203.pdf">Original lab sheet (PDF)</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%204/README.md">
+      <h3>04 · LoRA / QLoRA Fine-Tuning</h3>
+      <p>Adapt a compact instruction model to a specific customer-support domain and compare it with the original base model.</p>
+      <p><a href="Lab%20Sheet%204/README.md">Open Lab 04 documentation →</a> · <a href="Lab%20Sheet%204/Lab%20sheet%204.pdf">Original lab sheet (PDF)</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%205/README.md">
+      <h3>05 · Retrieval-Augmented Generation</h3>
+      <p>Build a document-grounded university assistant that indexes multiple PDFs, retrieves relevant passages, and answers with source information.</p>
+      <p><a href="Lab%20Sheet%205/README.md">Open Lab 05 documentation →</a> · <a href="Lab%20Sheet%205/Lab%20sheet%205.pdf">Original lab sheet (PDF)</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="Lab%20Sheet%206/README.md">
+      <h3>06 · Tool-Using AI Agents</h3>
+      <p>Connect a local LLM to tools, persistent memory, document retrieval, desktop functions, and selected Google services.</p>
+      <p><a href="Lab%20Sheet%206/README.md">Open Lab 06 documentation →</a> · </p>
+    </td>
+  </tr>
+</table>
 
-## 4. Technical Competencies
+## Learning progression
 
-The practical activities provided hands-on experience across several areas of machine learning and generative AI development.
+The activities can be understood as a sequence of increasingly capable language-based systems:
 
-| Area | Practical Competencies | Laboratory |
+```mermaid
+flowchart TD
+    A[01 · NLP foundations<br/>Text features and classification]
+    B[02 · AI product thinking<br/>User problem and system design]
+    C[03 · Transformer modelling<br/>Attention and next-token prediction]
+    D[04 · Model adaptation<br/>LoRA and QLoRA]
+    E[05 · Grounded generation<br/>Retrieval-Augmented Generation]
+    F[06 · Agentic systems<br/>Tools, memory and integrations]
+    A --> B --> C --> D --> E --> F
+```
+
+The first activity provides a foundation in text processing and evaluation. The later activities introduce neural language modelling, fine-tuning, retrieval of external knowledge, and controlled actions through tools.
+
+---
+
+# Laboratory summaries
+
+## Lab 01 — Sentiment Analysis Using Traditional Machine Learning
+
+<p align="center">
+  <img src="Lab%20Sheet%201/Screenshots/04-sentiment-distribution-chart.png" alt="Positive and negative sentiment distribution" width="78%">
+</p>
+
+**Original sheet:** [Lab sheet 1 (PDF)](Lab%20Sheet%201/Lab%20sheet%201.pdf) · **Implementation:** [Lab 01 README](Lab%20Sheet%201/README.md) · **Notebook:** [sentiment_analysis.ipynb](Lab%20Sheet%201/Notebook/sentiment_analysis.ipynb)
+
+### Purpose of the activity
+
+The first laboratory introduces basic NLP through binary sentiment classification. The practical uses the **UCI Sentiment Labelled Sentences Dataset**, which contains review sentences from Amazon, IMDb, and Yelp. Each sentence is assigned one of two labels: `0` for negative sentiment and `1` for positive sentiment.
+
+The sheet specifies a one-hour Python practical using Pandas, NumPy, NLTK, Scikit-learn, Matplotlib, and Seaborn.
+
+### What the original lab sheet asks you to do
+
+1. Download and load the labelled sentiment dataset.
+2. Clean the text by converting it to lowercase, removing unnecessary characters and punctuation, removing extra whitespace, and creating a clean-text field.
+3. Compare original sentences with their preprocessed versions.
+4. Explore positive and negative examples, frequent words, and differences in vocabulary between the two classes.
+5. Split the dataset into training and testing subsets.
+6. Create a Bag of Words (BOW) representation.
+7. Train a machine-learning classifier, such as SVM or Logistic Regression.
+8. Evaluate it using Accuracy, Precision, Recall, and F1-score, and test it with a new sentence.
+
+### Work recorded in this portfolio
+
+The notebook loads the data into a Pandas DataFrame, keeps the original text, prepares a cleaned-text column, explores class balance and frequent vocabulary, and visualises positive-versus-negative word patterns. It then compares two feature/model combinations:
+
+| Pipeline | Text representation | Classifier |
 |---|---|---|
-| Data Preparation | Dataset validation, preprocessing, duplicate detection, and partitioning | 01, 03, 04 |
-| Traditional NLP | Bag of Words, TF-IDF, and sentiment classification | 01 |
-| AI Product Design | User-centred design, system architecture, and feasibility analysis | 02 |
-| Deep Learning | Causal attention, Transformer architecture, and autoregressive generation | 03 |
-| Model Adaptation | LoRA, QLoRA, quantisation, and supervised fine-tuning | 04 |
-| Knowledge Retrieval | Document processing, embeddings, vector databases, and semantic search | 05, 06 |
-| AI Application Development | Gradio, Streamlit, and local model integration | 03, 05 |
-| Agent Development | Tool calling, persistent memory, and external API integration | 06 |
-| Workflow Automation | Docker, n8n, and Google Workspace integration | 06 |
-| Experimental Evaluation | Cross-validation, loss, perplexity, factual correctness, and functional testing | 01, 03, 04, 05, 06 |
+| Model A | Bag of Words (unigrams and bigrams) | Logistic Regression |
+| Model B | TF-IDF (unigrams and bigrams) | Linear Support Vector Machine |
 
-## 5. Critical Evaluation Across the Portfolio
+The split recorded in the notebook is stratified, with 80% used for training and 20% for testing. The saved performance comparison reports the following results:
 
-Several important observations emerged throughout the laboratory activities.
+| Metric | BOW + Logistic Regression | TF-IDF + Linear SVM |
+|---|---:|---:|
+| Accuracy | 83.45% | 83.45% |
+| Precision | 85.50% | 85.50% |
+| Recall | 80.87% | 80.87% |
+| F1-score | 83.12% | 83.12% |
 
-### Evaluation and Model Selection
+These are the values in the saved `model_performance_comparison.csv`; they do not show one model outperforming the other. The notebook's automatic selection retained BOW + Logistic Regression because it appeared first when the maximum F1-score was selected.
 
-The sentiment-classification experiments demonstrated the importance of selecting models using validation performance rather than the highest observed test accuracy. The Transformer experiments further showed how differences in evaluation protocols can influence the interpretation of model performance.
+> **Dataset validation point:** The submitted notebook records **2,748 loaded rows** (2,198 training and 550 testing), while the UCI dataset description specifies 3,000 sentences. The reason for the difference is not established in the supplied files. It should be checked before describing this run as using the complete 3,000-row dataset.
 
-### Fine-Tuning and Factual Reliability
+### What this lab demonstrates
 
-The ByteNova experiments demonstrated that successful fine-tuning and reduced validation loss do not guarantee reliable factual knowledge. Limited generalisation and unsupported claims remained important challenges despite improvements on selected questions.
+This practical shows how unstructured language is converted into numerical features before classification. It also demonstrates why an evaluation should use more than accuracy: precision, recall, F1-score, class reports, and confusion matrices reveal different aspects of classification behaviour. Testing new sentences demonstrates the complete prediction pipeline, while the dataset-count discrepancy is an important reproducibility limitation.
 
-### Retrieval and Answer Generation
+**Evidence and files:** [Sentiment analysis notebook](Lab%20Sheet%201/Notebook/sentiment_analysis.ipynb) · [Model comparison CSV](Lab%20Sheet%201/results/model_performance_comparison.csv) · [Classification reports](Lab%20Sheet%201/results/) · [Screenshot gallery](Lab%20Sheet%201/Screenshots/)
 
-UniGuide AI demonstrated that successful retrieval does not necessarily lead to complete, correct, or appropriately cited answers. Retrieval quality, generation quality, and citation reliability therefore require separate evaluation.
+---
 
-### Agent Reliability and Human Oversight
+## Lab 02 — LLMs in Everyday Life: FocusMate
 
-Cognivex AI highlighted the additional risks introduced when language models interact with external tools and services. Approval mechanisms, validation, and restricted permissions are necessary safeguards, but they do not eliminate every possible failure.
+<p align="center">
+  <img src="Lab%20Sheet%202/ScreenShots/FocusMate%20System%20Architecture%20Infographic.png" alt="FocusMate proposed system architecture" width="92%">
+</p>
 
-Together, these observations demonstrate the importance of evaluating AI systems according to their intended tasks, available evidence, and practical limitations rather than relying on a single performance measure.
+**Original sheet:** [Lab sheet 2 (PDF)](Lab%20Sheet%202/Lab%20sheet%202.pdf) · **Implementation record:** [Lab 02 README](Lab%20Sheet%202/README.md) · **Group documents:** [Group activity folder](Lab%20Sheet%202/group-activity/)
 
-## 6. Technologies and Development Environment
+### Purpose of the activity
 
-| Category | Technologies |
+This is a group-based product-design exercise. The lab asks students to use an LLM as a product-development partner to explore an everyday student challenge, create an innovative product concept, identify its target users and key features, and prepare a visual prototype or mock-up. The final presentation is specified as **2–3 minutes per group** and should briefly explain the problem, proposed product, development process, and how the group used an LLM.
+
+### The eight challenge options in the sheet
+
+| Group | Student challenge | Product-design goal |
+|---|---|---|
+| 1 | The Forgetful Student | Help students remember and manage items needed throughout the day. |
+| 2 | The Distracted Student | Help students reduce distractions and maintain study focus. |
+| 3 | The Food Waster | Reduce unnecessary food waste and help students use or share surplus food. |
+| 4 | The Dehydrated Student | Encourage better water-drinking habits during the day. |
+| 5 | The Busy Student | Help students organise study, activities, personal time, and deadlines. |
+| 6 | The Plastic Problem | Make reducing single-use plastic easier and more attractive. |
+| 7 | The Overloaded Student | Help students organise, carry, or reduce the items they take to university. |
+| 8 | The Budget-Challenged Student | Help students understand and manage everyday spending. |
+
+### Selected group activity — Group 02: The Distracted Student
+
+The submitted group work addresses difficulty maintaining concentration because of social-media notifications, mobile applications, environmental noise, interruptions, and reduced attention during long study sessions. The team proposed **FocusMate — an AI-Powered Student Focus Management System**.
+
+The concept combines three components:
+
+| Component | Proposed role |
 |---|---|
-| Programming | Python, PowerShell |
-| Development | Jupyter Notebook, Visual Studio Code |
-| Data Analysis | Pandas, NumPy |
-| Visualisation | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn |
-| Deep Learning | PyTorch, CUDA |
-| Language Models | Hugging Face Transformers, Qwen2.5, Llama 3.2 |
-| Fine-Tuning | PEFT, TRL, BitsAndBytes, Accelerate |
-| Retrieval | LangChain, Qwen3 Embeddings, ChromaDB |
-| Application Interfaces | Gradio, Streamlit |
-| Agent Tools | SQLite, PyAutoGUI, PyGetWindow |
-| Automation | Docker, n8n, Google Workspace APIs |
-| Version Control | Git, GitHub |
+| Smart headset | Active Noise Cancellation, adaptive transparency, configurable audio, and priority audio notifications. |
+| AI-powered mobile application | Study-session management, context-aware application blocking, notification prioritisation, analytics, recommendations, and an optional study assistant. |
+| AI eye-tracking camera | Estimates gaze direction, eye closure, and possible drowsiness, then passes confidence-aware signals to the application. |
 
-GPU-based model training and fine-tuning were conducted using an **NVIDIA RTX 4060 Laptop GPU**. Dedicated Python environments were used to manage laboratory-specific dependencies.
+### Main proposed features
 
-## 7. Repository Organisation
+- **Intelligent noise management:** reduce distracting background noise while allowing safety sounds to pass through where supported.
+- **Context-aware application blocking:** let students restrict selected apps while allowing educational use cases where operating-system permissions make that possible.
+- **Notification prioritisation:** use NLP to classify messages into critical, important, normal, and distracting categories, with user-configurable overrides.
+- **Attention and drowsiness estimates:** consider eye-closure indicators such as Eye Aspect Ratio (EAR) and PERCLOS, calibration, individual baselines, and other signals before making a suggestion.
+- **Adaptive focus and recovery:** personalise session lengths and breaks, and suggest a short break or other recovery action when appropriate.
+- **Optional LLM study assistant:** summarise learning notes, explain difficult concepts, and generate revision questions or quizzes.
+- **Study planning and analytics:** connect study sessions with calendars and provide trends for study time, session completion, and interruptions.
 
-The repository is organised by laboratory so that each activity has its own documentation and supporting materials.
+### How AI is proposed to be used
+
+| AI area | Proposed responsibility |
+|---|---|
+| Computer Vision | Estimate gaze, eye closure, and visual-attention patterns. |
+| Natural Language Processing | Classify and prioritise notification text. |
+| Machine Learning | Learn individual study and application-use patterns. |
+| Recommendation logic | Combine available signals and user preferences to suggest study actions. |
+| Large Language Model | Support the optional study assistant with summaries, explanations, and quizzes. |
+
+### Responsible-design considerations
+
+The group README explicitly treats camera results as estimates, not definitive proof of concentration or understanding. It also identifies privacy, consent, camera permission, accessibility, user control, cost, and technical limitations. Students should be able to disable camera monitoring and configure what is blocked or prioritised. Headset noise isolation should not prevent important safety sounds from being heard.
+
+**What was delivered:** two visual infographics, a product concept, feature design, proposed AI architecture, group discussion/outcome records, and an evaluation plan. The README correctly states that FocusMate is a **proposed design**, not a fully built or experimentally validated system.
+
+**Evidence and files:** [FocusMate concept infographic](Lab%20Sheet%202/ScreenShots/FocusMate_%20AI%20Student%20Focus%20System.png) · [System architecture infographic](Lab%20Sheet%202/ScreenShots/FocusMate%20System%20Architecture%20Infographic.png) · [Discussion summary](Lab%20Sheet%202/group-activity/discussion-summary.md) · [Activity outcomes](Lab%20Sheet%202/group-activity/activity-outcomes.md)
+
+---
+
+## Lab 03 — Developing a Tiny Transformer Language Model
+
+<p align="center">
+  <img src="Lab%20Sheet%203/Lab_3%20TinyTransformer/Results/training_loss.png" alt="Tiny Transformer training and validation loss" width="86%">
+</p>
+
+**Original sheet:** [Lab sheet 3 (PDF)](Lab%20Sheet%203/Lab%20sheet%203.pdf) · **Implementation record:** [Lab 03 README](Lab%20Sheet%203/README.md) · **Project folder:** [Lab_3 TinyTransformer](Lab%20Sheet%203/Lab_3%20TinyTransformer/)
+
+### Purpose of the activity
+
+This practical moves from using existing machine-learning classifiers to building a small language model. The sheet asks students to load the **`roneneldan/TinyStories`** dataset from Hugging Face, prepare text for next-token prediction, implement a Transformer, train it, evaluate it, and generate stories from a starting prompt.
+
+### What the original lab sheet asks you to do
+
+1. Load and explore TinyStories, including example stories and their text lengths.
+2. Select a small subset and preprocess it using character-level tokenisation or another tokenizer.
+3. Build input and target sequences so the model learns to predict the next token.
+4. Implement token embeddings, positional embeddings, masked multi-head self-attention, feed-forward layers, residual connections, and layer normalisation.
+5. Initialise model parameters, choose a loss function, and configure an optimiser.
+6. Train using cross-entropy loss, backpropagation, and parameter updates.
+7. Record and plot training and validation loss over epochs.
+8. Evaluate using validation loss and perplexity.
+9. Generate story continuations from prompts such as “Once upon a time”.
+10. Change model settings such as layer count, attention heads, or epochs and compare their effects.
+11. Save the trained model and configuration. A Gradio chat window is listed as optional.
+
+### What is implemented in this portfolio
+
+The supplied project contains a Python implementation divided into modules for data loading, model definition, training, generation, configuration, and experiments. It also contains saved model checkpoints, vocabulary/configuration files, experiment summaries, sample/generated stories, a training-history record, a loss graph, and a test file. The optional chat interface is represented by `chat_app.py` and the screenshots in the project folder.
+
+The saved baseline run summary records:
+
+| Item | Recorded value |
+|---|---:|
+| Dataset | `roneneldan/TinyStories` |
+| Training stories | 1,500 |
+| Validation stories | 200 |
+| Tokenisation | Character-level with PAD, UNK, BOS, EOS tokens |
+| Vocabulary size | 81 |
+| Transformer layers | 3 |
+| Attention heads | 4 |
+| Context / block size | 128 |
+| Completed epochs | 5 |
+| Trainable parameters | 621,824 |
+| Validation loss | 1.611362 |
+| Validation perplexity | 5.009629 |
+| Recorded device | CPU |
+
+Additional experiment records compare fewer Transformer layers, fewer attention heads, and a different number of training epochs. The corresponding configuration and validation-loss information is stored under `Results/experiments/` and in the experiment comparison files.
+
+### What this lab demonstrates
+
+A causal (autoregressive) Transformer uses masked self-attention so that a token prediction can depend on earlier positions without seeing future target tokens. The practical connects that architecture to a complete training loop: prepare shifted sequences, compute next-token loss, update parameters, monitor validation behaviour, and sample output from a prompt.
+
+The saved generated text is experimental. A small model trained on a limited subset may produce misspellings, incoherent phrases, or weak story structure; lower loss is useful evidence about prediction on the validation subset, but it does not by itself establish high-quality story generation.
+
+**Evidence and files:** [Main entry point](Lab%20Sheet%203/Lab_3%20TinyTransformer/main.py) · [Transformer modules](Lab%20Sheet%203/Lab_3%20TinyTransformer/tiny_transformer_lab/) · [Training summary](Lab%20Sheet%203/Lab_3%20TinyTransformer/Results/run_summary.json) · [Evaluation metrics](Lab%20Sheet%203/Lab_3%20TinyTransformer/Results/evaluation_metrics.json) · [Experiment comparison](Lab%20Sheet%203/Lab_3%20TinyTransformer/Results/experiment_comparison.json) · [StoryForge screenshots](Lab%20Sheet%203/Lab_3%20TinyTransformer/screenshots/)
+
+---
+
+## Lab 04 — Fine-Tuning an LLM Using LoRA / QLoRA
+
+<p align="center">
+  <img src="Lab%20Sheet%204/Results/figures/training_validation_loss.png" alt="ByteNova training and validation loss" width="86%">
+</p>
+
+**Original sheet:** [Lab sheet 4 (PDF)](Lab%20Sheet%204/Lab%20sheet%204.pdf) · **Implementation record:** [Lab 04 README](Lab%20Sheet%204/README.md) · **Notebook:** [PUSL3205_Lab04_LoRA_QLoRA.ipynb](Lab%20Sheet%204/NoteBook/PUSL3205_Lab04_LoRA_QLoRA.ipynb)
+
+### Purpose of the activity
+
+This lab investigates how an existing instruction-tuned language model can be adapted to a focused domain without updating all of its parameters. The sheet introduces **LoRA (Low-Rank Adaptation)** and **QLoRA (Quantised LoRA)** as parameter-efficient fine-tuning approaches.
+
+### What the original lab sheet asks you to do
+
+1. Install the relevant libraries: Transformers, Datasets, PEFT, TRL, Accelerate, and BitsAndBytes.
+2. Check whether a GPU is available and record its type and memory; explain why a GPU is useful for fine-tuning.
+3. Select a small instruction-tuned causal language model compatible with the available hardware. The sheet gives Qwen2.5-0.5B-Instruct and SmolLM2-360M-Instruct as examples.
+4. Prepare a domain-specific dataset containing at least 30 question-and-answer pairs.
+5. Configure LoRA through PEFT. Where supported and useful for limited GPU memory, use QLoRA with 4-bit quantisation.
+6. Apply supervised fine-tuning with a supported workflow such as TRL's `SFTTrainer`.
+7. Compare the original and fine-tuned models on the same questions, including questions not present in the training data.
+
+### What is implemented in this portfolio
+
+The notebook implements a computer-shop customer-support example for **TechZone**. The supplied `Dataset.csv` contains 40 question-answer records, exceeding the sheet's minimum of 30. The notebook:
+
+- checks the runtime, GPU availability, GPU memory, and BitsAndBytes availability;
+- selects QLoRA on a compatible CUDA/BitsAndBytes environment and falls back to ordinary LoRA when that configuration is not available;
+- loads `Qwen/Qwen2.5-0.5B-Instruct` and formats the domain examples using the model's chat template;
+- creates an 80/20 training-validation split and keeps a separate set of unseen test questions;
+- configures LoRA adapter layers and uses TRL's `SFTTrainer` for supervised fine-tuning;
+- records training/evaluation loss, model responses, comparisons, and evaluation files.
+
+The LoRA configuration in the notebook uses rank 8, alpha 16, and dropout 0.05. When QLoRA is selected, the notebook configures 4-bit NF4 quantisation. The notebook also records why precision settings and GPU compatibility matter to the training process.
+
+### Interpreting the evaluation
+
+The saved result folders compare original and fine-tuned responses, include seen/unseen question records, and contain reviewed evaluation CSV files. The reviewed 28-response comparison records strict factual accuracy of 7.14% for the original model, 10.71% for Experiment 01, and 14.29% for Experiment 02. A separate fresh 12-question evaluation records 16.67% for the original model and 41.67% for each fine-tuned experiment.
+
+These small evaluations show improvements on selected examples, but they also show that fine-tuning does not automatically make a model factually reliable. The assessment files distinguish proposed/AI-assisted assessments from reviewed results; these figures should not be presented as a large, independent human evaluation. The project README therefore recommends reviewing answers manually and reporting the evaluation method transparently.
+
+**Evidence and files:** [Dataset CSV](Lab%20Sheet%204/NoteBook/Dataset.csv) · [Notebook](Lab%20Sheet%204/NoteBook/PUSL3205_Lab04_LoRA_QLoRA.ipynb) · [Baseline responses](Lab%20Sheet%204/Results/baseline/baseline_responses.csv) · [Fine-tuned responses](Lab%20Sheet%204/Results/fine_tuned/fine_tuned_responses.csv) · [Reviewed metrics](Lab%20Sheet%204/Results/evaluation/reviewed/final_model_metrics.csv) · [Fresh evaluation](Lab%20Sheet%204/Results/fresh_evaluation/fresh_model_metrics.csv)
+
+---
+
+## Lab 05 — Retrieval-Augmented Generation: University Knowledge Assistant
+
+<p align="center">
+  <img src="Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/ScreenShot/01_application_interface.png" alt="University RAG assistant application interface" width="92%">
+</p>
+
+**Original sheet:** [Lab sheet 5 (PDF)](Lab%20Sheet%205/Lab%20sheet%205.pdf) · **Implementation record:** [Lab 05 README](Lab%20Sheet%205/README.md) · **Application:** [Lab-05 University_RAG_Assistant](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/)
+
+### Purpose of the activity
+
+The fifth laboratory introduces **Retrieval-Augmented Generation (RAG)**. Instead of expecting a language model to answer every university question from its learned parameters, a RAG system first retrieves relevant content from user-provided documents and then supplies that content to the language model as evidence for the answer.
+
+### What the original lab sheet asks you to do
+
+The sheet first guides students through a local Python RAG environment. It specifies Python virtual-environment setup, installation of LangChain and related packages, ChromaDB, Streamlit, PDF/document tooling, and Ollama. The example local models are **Llama 3.2 3B** for answer generation and **Qwen3 Embedding 0.6B** for producing document/query embeddings.
+
+The basic workflow is to create an ingestion script, create a RAG pipeline, build a small chat interface, and test it. The main extension task asks students to modify the application so it can read multiple PDFs and allow users to upload their own PDFs and ask questions about them.
+
+### Implemented RAG workflow
+
+The submitted University AI Assistant follows this pipeline:
+
+```mermaid
+flowchart TD
+    A[Upload or place PDF documents] --> B[Extract text and page metadata]
+    B --> C[Split text into overlapping chunks]
+    C --> D[Qwen3 Embedding model]
+    D --> E[(ChromaDB vector store)]
+    Q[User question] --> QE[Question embedding]
+    QE --> R[Similarity retrieval]
+    E --> R
+    R --> CXT[Retrieved document context]
+    CXT --> L[Llama 3.2 3B via Ollama]
+    L --> ANS[Answer with source document/page]
+    ANS --> UI[Streamlit interface]
+    ANS --> LOG[Results.txt log]
+```
+
+The project supports multiple PDFs, extracts text page by page, chunks the content with overlap, creates embeddings, stores vectors in ChromaDB, retrieves relevant chunks for a question, and sends the evidence to Llama 3.2 3B. The interface displays the answer and source information. The application is instructed to indicate when the available document evidence does not contain an answer. Successful question/answer activity is recorded in `Results.txt` with timestamps and source-page information.
+
+The project settings record a target chunk size of 800 characters, chunk overlap of 120, and top-k retrieval of 4. These are configurable starting values for the practical, not universal best settings.
+
+### Advanced RAG group activity in the sheet
+
+The final part of Lab Sheet 5 asks groups to investigate limitations of a basic RAG system that uses fixed-size chunking, dense-vector retrieval, and top-k similarity search. Each group is asked to improve at least one limitation, implement and evaluate the enhanced design, and compare it with the basic system.
+
+| Group | Advanced RAG direction | Main investigation |
+|---|---|---|
+| 1 | Hybrid Retrieval and Reranking | Combine BM25 and vector retrieval, rank fusion, and reranking; compare Recall@5, MRR, answer correctness, and latency. |
+| 2 | Context-Aware / Hierarchical RAG | Compare fixed-size, section-based, and parent-child chunking for long academic handbooks. |
+| 3 | Corrective and Evidence-Verified RAG | Add retrieval-quality checks and retries; assess unsupported answers and abstention accuracy. |
+| 4 | Knowledge Graph RAG | Extract entities such as programmes, modules, prerequisites, and departments; evaluate multi-hop academic questions. |
+| 5 | Multilingual University RAG | Test English, Sinhala, and Tamil questions using multilingual embeddings, query translation, and cross-lingual retrieval. |
+
+The expected group deliverables are a working enhanced application, an architecture diagram, source code and setup instructions, an evaluation dataset with questions/reference answers/supporting documents, baseline-versus-proposed experimental results, a technical report, and a live demonstration. The sheet emphasises trade-offs between retrieval quality, answer reliability, computational cost, and system complexity.
+
+### Evaluation and limitations
+
+The submitted repository includes development and held-out evaluation records, prompt trials, manual-review templates, and comparison figures. These files allow retrieval, citation, answer, abstention, and response-time behaviour to be inspected separately. That separation matters: retrieving the correct page does not guarantee that the generated answer is complete or that every citation is correct. Results should be interpreted in light of the small evaluation sets and the specific university documents used.
+
+**Evidence and files:** [Application code](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/app.py) · [Ingestion pipeline](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/ingest.py) · [RAG pipeline](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/rag_pipeline.py) · [Configuration](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/config.py) · [Screenshots](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/ScreenShot/) · [Evaluation records](Lab%20Sheet%205/Lab-05%20University_RAG_Assistant/results/evaluation/)
+
+---
+
+## Lab 06 — Tool-Using AI Agents and Workflow Automation
+
+<p align="center">
+  <img src="Lab%20Sheet%206/screenshots/Part-C/03_RAG_Search_Tool_Retrieval_Results.png.png" alt="Lab 06 agent invoking a university RAG search tool" width="92%">
+</p>
+
+**Documentation supplied:** [Lab 06 README](Lab%20Sheet%206/README.md) · **Source code:** [src folder](Lab%20Sheet%206/src/) · **Google setup:** [Google API setup guide](Lab%20Sheet%206/google/GOOGLE_SETUP.md)
+
+
+### Purpose and environment
+
+The supplied Lab 06 project demonstrates how a locally run language model can select and call tools instead of only generating free-form text. The README recommends Windows 10/11 for desktop automation, Python 3.11 or newer, Ollama, the `llama3.2:3b` chat model, and `nomic-embed-text` for local RAG embeddings. Docker is listed as necessary only for the n8n component, and a Google account/API configuration is required for the Calendar and Workspace-related exercises.
+
+### Practical components represented in the supplied project
+
+| Part | Component | What it demonstrates |
+|---|---|---|
+| A | Calculator agent | Safely evaluates arithmetic requests through a calculator tool. |
+| A extension | Multiple-tools agent | Chooses between tools for calculations, date/time, file search, file creation, system information, and supported Windows desktop actions. |
+| B | Persistent memory | Stores explicitly supplied facts in SQLite and retrieves them again, including after restarting the program. |
+| C | RAG-powered agent | Calls a document-search tool backed by a local Chroma index to retrieve university information from PDF, TXT, or Markdown sources. |
+| D | Google Calendar | Lists calendar events and supports event creation after explicit confirmation. |
+| Final exercise | Intelligent University Assistant | Combines university RAG, memory search, calculator, Calendar operations, and Google Sheets/Docs/Gmail functions. |
+
+The code is organised into shared agent/tool-loop logic, configuration, desktop tools, memory storage, RAG storage, Google-service helpers, and separate modules for each practical part. PowerShell launchers are provided to start the activities in order.
+
+### Tool use, permissions, and human oversight
+
+An agent can affect external systems, so the README includes safeguards. File operations are restricted to a configured workspace. The sample memory stores a limited set of explicitly stated facts rather than silently claiming to understand every conversation. Google write actions such as creating calendar events, updating Sheets, creating Docs, or sending Gmail messages require the user to type `YES` in the terminal. The README also recommends using dummy student data unless access to real personal data has been explicitly authorised.
+
+The screenshots show evidence for file search and creation, memory storage/retrieval and persistence, RAG search, and Calendar listing/event creation. Tests are provided for the safe calculator and memory store.
+
+**Evidence and files:** [Calculator agent](Lab%20Sheet%206/src/part_a_calculator_agent.py) · [Multiple-tools agent](Lab%20Sheet%206/src/part_a_multiple_tools_agent.py) · [Memory agent](Lab%20Sheet%206/src/part_b_memory_agent.py) · [RAG agent](Lab%20Sheet%206/src/part_c_rag_agent.py) · [Calendar agent](Lab%20Sheet%206/src/part_d_google_calendar.py) · [Final assistant](Lab%20Sheet%206/src/part_f_university_assistant.py) · [Tests](Lab%20Sheet%206/tests/)
+
+---
+
+## Technical skills developed
+
+| Area | Concepts and tools | Laboratory |
+|---|---|---|
+| NLP data preparation | Text cleaning, class labels, frequency analysis, train/test splitting | 01 |
+| Traditional machine learning | BOW, TF-IDF, Logistic Regression, Linear SVM | 01 |
+| AI product thinking | User problem analysis, proposed AI architecture, feature design, responsible design | 02 |
+| Transformer fundamentals | Character-level tokenisation, embeddings, masked self-attention, residual paths, LayerNorm | 03 |
+| Language-model training | Next-token prediction, cross-entropy loss, optimisation, perplexity, text generation | 03 |
+| Parameter-efficient adaptation | PEFT, LoRA, 4-bit QLoRA, SFTTrainer, adapter-based training | 04 |
+| Retrieval systems | PDF text extraction, chunking, embeddings, vector databases, semantic retrieval | 05, 06 |
+| LLM applications | Local Ollama models, Streamlit, Gradio, grounded answer generation | 03, 05 |
+| Agent development | Tool calling, safe calculator, state, persistent memory, desktop and API tools | 06 |
+| Evaluation | Classification metrics, validation loss, perplexity, seen/unseen questions, retrieval/citation checks | 01, 03, 04, 05 |
+| Reproducible development | Python environments, dependency files, notebooks, tests, saved results, Git/GitHub | 01–06 |
+
+## Evidence, reproducibility, and limitations
+
+This repository retains the notebooks, source files, result tables, model/configuration artefacts, screenshots, and lab-specific documentation that were included in the supplied archive. The individual lab READMEs explain the required environment and run commands in more detail.
+
+A few points should be kept in mind when interpreting the evidence:
+
+- Screenshots and saved result files document the supplied work; they are not proof that every experiment has just been re-run on a different computer.
+- Training or generation can change with the model revision, seed, hardware, package versions, sampling settings, dataset and runtime configuration.
+- Lab 01's notebook records fewer loaded examples than the UCI dataset specification; the discrepancy is explicitly noted above and in the lab README.
+- Lab 02 is a proposal and group presentation activity, not a software implementation assessment.
+- Lab 03 is a small experimental Transformer. Its output quality should be assessed as a learning exercise, not compared with production LLMs.
+- Lab 04's dataset and evaluations are small; model-generated or AI-assisted response assessments must not be described as an independent human evaluation.
+- Lab 05's document answers depend on the PDFs placed in the knowledge base. Retrieval success, factual correctness, and citation accuracy are separate evaluation concerns.
+- Lab 06 requires local Ollama models, environment variables, Google OAuth/API configuration for Google features, and Windows desktop permissions for some tools.
+- Secrets, OAuth credentials, and personal `.env` files should not be committed to a public repository.
+
+## Repository structure
 
 ```text
-PUSL3205-LLM-Practical-Portfolio/
-|
-|-- README.md
-|-- Final-Reflection.md
-|
-|-- Lab-01-Machine-Learning/
-|-- Lab-02-LLM-Everyday-Life/
-|-- Lab-03-Tiny-Transformer/
-|-- Lab-04-Fine-Tune/
-|-- Lab-05-RAG-Pipeline/
-|-- Lab-06-AI-Agents/
-|
-`-- .gitignore
+PUSL3205_Practical_Portfolio/
+│
+├── README.md                         # This full portfolio overview
+├── Final-Reflection.md               # Individual reflection draft/record
+│
+├── Lab Sheet 1/                      # Sentiment analysis
+├── Lab Sheet 2/                      # FocusMate group product design
+├── Lab Sheet 3/                      # Tiny Transformer
+├── Lab Sheet 4/                      # LoRA / QLoRA fine-tuning
+├── Lab Sheet 5/                      # Multi-PDF RAG assistant
+└── Lab Sheet 6/                      # Tool-using agents
 ```
-
-Each laboratory contains its own README and relevant implementation materials. Depending on the activity, these include notebooks, source code, datasets, saved models, experimental results, screenshots, and supporting documentation.
-
-## 8. Reproducibility
-
-Clone the repository using:
-
-```bash
-git clone https://github.com/rdrajapaksha/PUSL3205-LLM-Practical-Portfolio.git
-cd PUSL3205-LLM-Practical-Portfolio
-```
-
-Each laboratory README provides the relevant environment requirements, execution instructions, and supporting evidence. Separate environments are recommended because the laboratory activities use different Python versions and dependencies.
-
-The saved experimental results document the completed work. Re-running training or generation experiments may produce different results because of model configuration, hardware, sampling, and software dependencies.
-
-**Reproducibility note:** Fresh installation and complete end-to-end reproduction have not been independently verified for every laboratory. The documented results should therefore be understood as the recorded outcomes of the completed practical experiments, rather than a guarantee that every result will be reproduced identically on another machine.
-
-## 9. Responsible AI and Professional Practice
-
-Responsible AI considerations were incorporated throughout the practical activities. These included reducing data leakage, recognising potential evaluation bias, documenting model limitations, distinguishing proposed features from implemented functionality, protecting private configuration, and introducing human approval for selected external actions.
-
-The laboratory applications remain experimental prototypes. Their results do not establish production-level reliability, security, or generalisation.
-
-Further independent evaluation, privacy review, and deployment-specific safeguards would be necessary before using these systems in real-world settings.
-
-## 10. Final Reflection
-
-The practical activities provided valuable experience in the end-to-end development of machine learning and generative AI systems, from dataset preparation and model training to application development, experimental evaluation, and responsible AI practices.
-
-My overall learning outcomes, technical challenges, critical observations, and future development priorities are discussed in the [Final Individual Reflection](Final-Reflection.md).
 
 ---
 
 <p align="center">
-  <strong>End of Practical Portfolio</strong><br>
-  <sub>PUSL3205 — Large Language Models and Generative AI</sub>
+  <strong>PUSL3205 — Large Language Models and Generative AI</strong><br>
+  <sub>From NLP foundations to Transformer models, retrieval-grounded generation, and tool-using agents.</sub>
 </p>
