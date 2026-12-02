@@ -92,7 +92,6 @@ The package versions used in this lab are available in [requirements.txt](requir
 
 All required laboratory tasks and the optional application were completed. The notebook also includes a discussion of the mechanisms used to improve model performance.
 
-**Implementation:** [Lab03_Tiny_Transformer.ipynb](notebooks/Lab03_Tiny_Transformer.ipynb)
 
 ## 5. Dataset and Preprocessing
 
@@ -125,10 +124,10 @@ The target definitions differ slightly between the two versions because the revi
 
 **Supporting results:**
 
-- [Sequence Coverage Audit](results/sequence_coverage_audit.csv)
-- [Cross-Split Similarity Audit](results/cross_split_similarity_audit.csv)
-- [Validation Screening Summary](results/validation_screening_summary.csv)
-- [Revised Sequence Coverage](results/revised_sequence_coverage.csv)
+- [Sequence Coverage Audit](Results/sequence_coverage_audit.csv)
+- [Cross-Split Similarity Audit](Results/cross_split_similarity_audit.csv)
+- [Validation Screening Summary](Results/validation_screening_summary.csv)
+- [Revised Sequence Coverage](Results/revised_sequence_coverage.csv)
 
 ## 6. Transformer Architecture
 
@@ -158,8 +157,6 @@ The causal attention mask prevents the model from accessing future tokens when p
 
 The revised model was trained using mixed precision, learning rate warm-up, cosine decay and padding-aware cross-entropy loss.
 
-[Final Model Configuration](models/revised_model_config.json)
-
 ## 7. Experimental Results
 
 ### 7.1 Initial Model Experiments
@@ -175,9 +172,9 @@ I experimented with different numbers of Transformer layers, attention heads and
 
 Experiment C produced the lowest validation loss among the initial configurations. Increasing the training duration was more effective than increasing the number of attention heads under the tested settings.
 
-![Initial Model Experiment Comparison](results/experiment_validation_loss.png)
+![Initial Model Experiment Comparison](Results/experiment_validation_loss.png)
 
-[Experiment Comparison Results](results/experiment_comparison.csv)
+[Experiment Comparison Results](Results/experiment_comparison.csv)
 
 ### 7.2 Common Test Comparison
 
@@ -193,7 +190,7 @@ The improved model achieved the lowest loss and perplexity in this experiment.
 
 However, the revised model was trained using overlapping windows with a context length of 256. This raised a question about whether the initial test protocol was suitable for comparing the models.
 
-[Three-Model Common Test Results](results/three_model_common_test_comparison.csv)
+[Three-Model Common Test Results](Results/three_model_common_test_comparison.csv)
 
 ### 7.3 Context-Aware Evaluation
 
@@ -211,7 +208,7 @@ An interesting observation was that the relative loss difference between the imp
 
 This suggests that evaluation conditions can have a considerable influence on model comparisons. However, the effects of context length, vocabulary, target selection and window construction cannot be separated using these results alone.
 
-[Context-Aware Evaluation Results](results/context_aware_comparison.csv)
+[Context-Aware Evaluation Results](Results/context_aware_comparison.csv)
 
 ### 7.4 Final Model Performance
 
@@ -232,13 +229,13 @@ I selected the revised model for the final application because it retains all el
 
 These validation results were obtained using the revised model's own evaluation protocol and are not directly comparable with validation metrics from the other versions.
 
-![Revised Model Training Performance](results/revised_training_performance.png)
+![Revised Model Training Performance](Results/revised_training_performance.png)
 
 **Supporting results:**
 
-- [Training History](results/revised_training_history.csv)
-- [Model Evaluation](results/revised_model_evaluation.csv)
-- [Screened Validation Evaluation](results/screened_validation_evaluation.csv)
+- [Training History](Results/revised_training_history.csv)
+- [Model Evaluation](Results/revised_model_evaluation.csv)
+- [Screened Validation Evaluation](Results/screened_validation_evaluation.csv)
 
 ## 8. StoryForge AI Application
 
@@ -258,11 +255,11 @@ The application allows users to enter a starting prompt and adjust the generatio
 
 ### Application Interface
 
-![StoryForge AI Interface](results/storyforge_revised_interface.png)
+![StoryForge AI Interface](Results/storyforge_revised_interface.png)
 
 ### Story Generation Example
 
-![StoryForge AI Story Generation](results/storyforge_revised_generation.png)
+![StoryForge AI Story Generation](Results/storyforge_revised_generation.png)
 
 ### Generation Results
 
@@ -280,7 +277,7 @@ All five selected stories terminated using EOS.
 
 The generated stories were generally recognisable as short narratives, although some contained repeated phrases, grammatical errors and inconsistencies. This showed that successful EOS prediction does not necessarily mean that a story is coherent.
 
-[Generated Story Results](results/revised_story_generation.csv)
+[Generated Story Results](Results/revised_story_generation.csv)
 
 ## 9. Model Saving and Verification
 
@@ -294,15 +291,8 @@ To check whether the saved models could be reused, I reconstructed each model an
 | Improved | 3,270,233 | PASS | PASS | PASS |
 | Revised | 3,271,772 | PASS | PASS | PASS |
 
-[Checkpoint Verification Results](results/final_checkpoint_verification.csv)
+[Checkpoint Verification Results](Results/final_checkpoint_verification.csv)
 
-### Saved Models
-
-| Model | Checkpoint | Configuration | Vocabulary |
-|---|---|---|---|
-| Original | [Checkpoint](models/tiny_transformer_best.pt) | [Config](models/model_config.json) | [Vocabulary](models/vocabulary.json) |
-| Improved | [Checkpoint](models/tiny_transformer_improved_best.pt) | [Config](models/improved_model_config.json) | [Vocabulary](models/improved_vocabulary.json) |
-| Revised | [Checkpoint](models/tiny_transformer_revised_best.pt) | [Config](models/revised_model_config.json) | [Vocabulary](models/revised_vocabulary.json) |
 
 ## 10. Observations and Challenges
 
