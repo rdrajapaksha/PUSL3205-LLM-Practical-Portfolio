@@ -85,7 +85,6 @@ Although Bag of Words with Logistic Regression achieved a slightly higher test a
 
 The experiment highlighted the importance of preventing data leakage and following appropriate model-selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
 
-**Resources:** [Laboratory Report](./Lab%20Sheet%201/README.md) · [Notebook](./Lab%20Sheet%201/Notebook/sentiment_analysis.ipynb) · [Experimental Results](./Lab%20Sheet%201/Results/)
 ---
 
 ### Lab 02 — LLMs in Everyday Life
@@ -104,7 +103,6 @@ An important design consideration was that eye movement and application usage ca
 
 FocusMate represents a **proposed AI product concept**, rather than a fully implemented application.
 
-**Resources:** [Laboratory Report](Lab%20Sheet%202/README.md) · [Group Activity](Lab%20Sheet%202/group-activity/) · [System Architecture](Lab%20Sheet%202/ScreenShots/FocusMate%System%Architecture%Infographic.png)
 
 ---
 
@@ -132,15 +130,10 @@ Three model versions were developed to investigate model configuration, sequence
 | Final validation perplexity | 1.932699 |
 | Training-target coverage | 100% |
 
-<p align="center">
-  <img src="Lab%20Sheet%203/Results/experiments_val_loss.png" alt="Revised Transformer training and validation performance" width="720">
-</p>
 
 The revised model retained all eligible training targets and introduced explicit story-boundary modelling. Model selection considered sequence coverage and EOS-based generation capabilities, rather than assuming that one model was superior under every evaluation condition.
 
 All three saved model checkpoints passed strict loading, vocabulary-consistency, and inference verification.
-
-**Resources:** [Laboratory Report](Lab%20Sheet%203/README.md) · [Notebook](Lab%20Sheet%203/Notebooks/Tiny_Transformer.ipynb) · [Experimental Results](Lab%20Sheet%203/results/) · [Application Interface](Lab%20Sheet%203/Results/experiments_val_loss.png)
 
 ---
 
@@ -168,8 +161,6 @@ The response assessments were AI-assisted, with limited personal student review 
 Both fine-tuned models demonstrated improvements on selected questions, but factual errors, unsupported claims, and limited generalisation remained significant concerns.
 
 The experiment demonstrated that lower validation loss does not necessarily translate into reliable factual responses. It also motivated the investigation of Retrieval-Augmented Generation in the following laboratory.
-
-**Resources:** [Laboratory Report](Lab%20Sheet%204/README.md) · [Notebook](Lab%20Sheet%204/notebooks/ByteNova_Fine_Tuning.ipynb) · [Final Evaluation](Lab%20Sheet%204/results/evaluation/reviewed/final_model_metrics.csv) · [Fresh Evaluation](Lab%20Sheet%204/results/fresh_evaluation/fresh_model_metrics.csv)
 
 ---
 
@@ -200,8 +191,6 @@ The original pipeline was retained because the alternative generation approaches
 
 Although the held-out evaluation achieved strong results, its small sample size, shared source documents, and lack of independent assessment limit the conclusions that can be drawn. A citation mismatch also demonstrated that factual correctness and citation reliability must be evaluated separately.
 
-**Resources:** [Laboratory Report](Lab%20Sheet%205/README.md) · [Notebook](Lab%20Sheet%205/notebooks/Lab05_RAG_Pipeline.ipynb) · [System Architecture](Lab%20Sheet%205/docs/system_architecture.md) · [Evaluation Results](Lab%20Sheet%205/results/evaluation/)
-
 ---
 
 ### Lab 06 — AI Agents and Workflow Automation
@@ -227,8 +216,6 @@ Human approval was incorporated before selected external actions, while the Pyth
 The Python and n8n components were evaluated through separate demonstrations. The final n8n workflow does not directly integrate the Python RAG pipeline or its explicit calendar conflict-checking logic.
 
 This laboratory demonstrated that reliable agent development requires more than connecting a language model to tools. Input validation, appropriate permissions, memory management, error handling, and human oversight are equally important.
-
-**Resources:** [Laboratory Report](Lab-06-AI-Agents/README.md) · [Final Exercise](Lab%20Sheet%206/docs/final_exercise.md) · [Workflow Exports](Lab%20Sheet%206/workflows/) · [Verification Results](Lab%20Sheet%206/results/)
 
 ## 4. Technical Competencies
 
