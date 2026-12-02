@@ -40,22 +40,6 @@ Beyond documenting successful implementations, I have considered the limitations
 
 The laboratory activities follow a structured progression from fundamental machine learning concepts towards advanced generative AI systems and intelligent automation.
 
-```mermaid
-flowchart TD
-    A["01 · Machine Learning Foundations<br/>Text Classification and Evaluation"]
-    B["02 · AI Application Design<br/>User-Centred AI Solutions"]
-    C["03 · Language Model Development<br/>Transformer Architecture"]
-    D["04 · Model Adaptation<br/>LoRA and QLoRA Fine-Tuning"]
-    E["05 · Knowledge-Grounded Generation<br/>Retrieval-Augmented Generation"]
-    F["06 · Agentic AI and Automation<br/>Tool Integration and Human Oversight"]
-
-    A --> B --> C --> D --> E --> F
-
-    classDef stage fill:#f1f5f9,stroke:#64748b,color:#1e293b,stroke-width:1px;
-    class A,B,C,D,E,F stage;
-```
-
-This progression demonstrates how theoretical understanding can be translated into practical AI solutions through implementation, experimentation, critical evaluation, and responsible development.
 
 ## 3. Laboratory Portfolio
 
@@ -63,12 +47,12 @@ The following table provides a quick route to the documentation for each laborat
 
 | Lab | Topic | Project or Activity | Documentation |
 |---|---|---|---|
-| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](Lab-01-Machine-Learning/README.md) |
-| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](Lab-02-LLM-Everyday-Life/README.md) |
-| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](Lab-03-Tiny-Transformer/README.md) |
-| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](Lab-04-Fine-Tune/README.md) |
-| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](Lab-05-RAG-Pipeline/README.md) |
-| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](Lab-06-AI-Agents/README.md) |
+| 01 | Traditional Machine Learning | Sentiment Analysis | [View Lab 01](Lab Sheet 1/README.md) |
+| 02 | LLMs in Everyday Life | FocusMate | [View Lab 02](Lab Sheet 2/README.md) |
+| 03 | Tiny Transformer | StoryForge AI | [View Lab 03](Lab Sheet 3/README.md) |
+| 04 | LoRA and QLoRA Fine-Tuning | ByteNova | [View Lab 04](Lab Sheet 4/README.md) |
+| 05 | Retrieval-Augmented Generation | UniGuide AI | [View Lab 05](Lab Sheet 5/README.md) |
+| 06 | AI Agents and Automation | Cognivex AI | [View Lab 06](Lab Sheet 6/README.md) |
 
 ### Lab 01 — Sentiment Analysis Using Traditional Machine Learning
 
@@ -92,12 +76,12 @@ I implemented four classification pipelines by combining Bag of Words and TF-IDF
 Although Bag of Words with Logistic Regression achieved a slightly higher test accuracy of 85.19%, TF-IDF with Linear SVM was retained because model selection was based on cross-validation performance rather than test-set results.
 
 <p align="center">
-  <img src="Lab-01-Machine-Learning/results/lab01_model_comparison.png" alt="Sentiment classification model comparison" width="720">
+  <img src="Lab Sheet 1/Screenshot/11.png" alt="Sentiment classification model comparison" width="720">
 </p>
 
 The experiment highlighted the importance of preventing data leakage and following appropriate model-selection procedures. Incorrect predictions involving contextual negation also demonstrated the limitations of traditional text representations.
 
-**Resources:** [Laboratory Report](Lab-01-Machine-Learning/README.md) · [Notebook](Lab-01-Machine-Learning/notebook/Lab01_Sentiment_Analysis.ipynb) · [Experimental Results](Lab-01-Machine-Learning/results/)
+**Resources:** [Laboratory Report](Lab Sheet 1/README.md) · [Notebook](Lab Sheet 1/notebook/Lab01_Sentiment_Analysis.ipynb) · [Experimental Results](Lab Sheet 1/results/)
 
 ---
 
