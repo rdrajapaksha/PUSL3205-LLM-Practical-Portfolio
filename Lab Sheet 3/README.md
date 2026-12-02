@@ -122,13 +122,6 @@ The revised model also includes UNK, BOS, EOS and PAD tokens. This allows the mo
 
 The target definitions differ slightly between the two versions because the revised implementation includes special tokens.
 
-**Supporting results:**
-
-- [Sequence Coverage Audit](Results/sequence_coverage_audit.csv)
-- [Cross-Split Similarity Audit](Results/cross_split_similarity_audit.csv)
-- [Validation Screening Summary](Results/validation_screening_summary.csv)
-- [Revised Sequence Coverage](Results/revised_sequence_coverage.csv)
-
 ## 6. Transformer Architecture
 
 The model was implemented using PyTorch. It includes token embeddings, learned positional embeddings, masked multi-head self-attention, feed-forward networks, residual connections and layer normalisation.
@@ -172,10 +165,6 @@ I experimented with different numbers of Transformer layers, attention heads and
 
 Experiment C produced the lowest validation loss among the initial configurations. Increasing the training duration was more effective than increasing the number of attention heads under the tested settings.
 
-![Initial Model Experiment Comparison](Results/experiment_validation_loss.png)
-
-[Experiment Comparison Results](Results/experiment_comparison.csv)
-
 ### 7.2 Common Test Comparison
 
 To compare the three model versions, I evaluated them using the same 200 stories, a context length of 128 and 183,264 character prediction targets.
@@ -189,8 +178,6 @@ To compare the three model versions, I evaluated them using the same 200 stories
 The improved model achieved the lowest loss and perplexity in this experiment.
 
 However, the revised model was trained using overlapping windows with a context length of 256. This raised a question about whether the initial test protocol was suitable for comparing the models.
-
-[Three-Model Common Test Results](Results/three_model_common_test_comparison.csv)
 
 ### 7.3 Context-Aware Evaluation
 
@@ -207,8 +194,6 @@ Each condition evaluated the same 157,864 character targets across the original 
 An interesting observation was that the relative loss difference between the improved and revised models decreased from approximately 24.28% to 0.15% when using the context-aware protocol with BOS.
 
 This suggests that evaluation conditions can have a considerable influence on model comparisons. However, the effects of context length, vocabulary, target selection and window construction cannot be separated using these results alone.
-
-[Context-Aware Evaluation Results](Results/context_aware_comparison.csv)
 
 ### 7.4 Final Model Performance
 
@@ -229,14 +214,6 @@ I selected the revised model for the final application because it retains all el
 
 These validation results were obtained using the revised model's own evaluation protocol and are not directly comparable with validation metrics from the other versions.
 
-![Revised Model Training Performance](Results/revised_training_performance.png)
-
-**Supporting results:**
-
-- [Training History](Results/revised_training_history.csv)
-- [Model Evaluation](Results/revised_model_evaluation.csv)
-- [Screened Validation Evaluation](Results/screened_validation_evaluation.csv)
-
 ## 8. StoryForge AI Application
 
 As part of the optional laboratory task, I developed a local Gradio application for generating stories.
@@ -252,14 +229,6 @@ The application allows users to enter a starting prompt and adjust the generatio
 - EOS-based generation termination
 - Generation time and speed information
 - Generate and clear controls
-
-### Application Interface
-
-![StoryForge AI Interface](Results/storyforge_revised_interface.png)
-
-### Story Generation Example
-
-![StoryForge AI Story Generation](Results/storyforge_revised_generation.png)
 
 ### Generation Results
 
@@ -277,8 +246,6 @@ All five selected stories terminated using EOS.
 
 The generated stories were generally recognisable as short narratives, although some contained repeated phrases, grammatical errors and inconsistencies. This showed that successful EOS prediction does not necessarily mean that a story is coherent.
 
-[Generated Story Results](Results/revised_story_generation.csv)
-
 ## 9. Model Saving and Verification
 
 I saved all three trained models together with their architecture configurations and vocabularies.
@@ -290,8 +257,6 @@ To check whether the saved models could be reused, I reconstructed each model an
 | Original | 630,732 | PASS | PASS | PASS |
 | Improved | 3,270,233 | PASS | PASS | PASS |
 | Revised | 3,271,772 | PASS | PASS | PASS |
-
-[Checkpoint Verification Results](Results/final_checkpoint_verification.csv)
 
 
 ## 10. Observations and Challenges
