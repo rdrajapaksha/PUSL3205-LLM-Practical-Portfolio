@@ -1,13 +1,23 @@
-**Student Name:** Ravindu Rajapaksha  
-**Student ID:** 10965292  
-**Module:** PUSL3205 – Large Language Models and Generative AI
+# Lab 03 results index
 
-# PUSL 3205 Lab Sheet 3 
+[← Lab 03 documentation](../../README.md)
 
-This project is a complete Python implementation of the supplied lab sheet. It loads a small subset of **`roneneldan/TinyStories`** from Hugging Face, explores the stories, builds a character-level next-token dataset, trains a decoder-only Transformer language model, evaluates it, generates stories, and saves the model and results.
+The recorded baseline run used 1,500 TinyStories training examples and 200 validation examples. It completed five epochs on the CPU with a 621,824-parameter model.
 
-The project is intentionally configured to use a manageable subset of the dataset rather than attempting to download the entire TinyStories corpus. It automatically selects CUDA, Apple MPS, or CPU, depending on what is available.
+| Result | File | Recorded value or purpose |
+|---|---|---|
+| Evaluation metrics | [`evaluation_metrics.json`](evaluation_metrics.json) | Validation loss 1.611362; perplexity 5.009629 |
+| Run configuration and summary | [`run_summary.json`](run_summary.json) | Dataset, training settings, model size and checkpoint paths |
+| Training history | [`training_history.csv`](training_history.csv) | Per-epoch training and validation loss |
+| Training curve | [`training_loss.png`](training_loss.png) | Baseline loss chart |
+| Settings comparison | [`experiment_comparison.csv`](experiment_comparison.csv) | Baseline, fewer layers, fewer heads and more epochs |
+| Experiment chart | [`experiments_val_loss.png`](experiments_val_loss.png) | Validation-loss comparison for the saved experiments |
+| Text-length analysis | [`text_length_analysis.csv`](text_length_analysis.csv) | Story character lengths and split labels |
+| Story-length chart | [`story_length_histogram.png`](story_length_histogram.png) | Distribution of story character lengths |
+| Generated text | [`generated_stories.txt`](generated_stories.txt) | Sample stories produced by the saved run |
+| Checkpoints and vocabulary | [`model/`](model/) | Best/last weights, vocabulary and model config |
 
+<<<<<<< HEAD
 ## 1. Project structure
 
 ```text
@@ -206,3 +216,6 @@ The following mechanisms are used in the implementation:
 These methods do not guarantee high-quality stories. Output quality depends on the selected data subset, model capacity, training time, random seed and hardware. A small character-level model may produce spelling mistakes, repetition or incoherent passages; this is a useful limitation to discuss in the lab report.
 
 
+=======
+The experiment configurations use a limited batch budget. Treat them as exploratory comparisons, not as a complete hyperparameter optimisation study.
+>>>>>>> bd23b25 (Update Readme files)
