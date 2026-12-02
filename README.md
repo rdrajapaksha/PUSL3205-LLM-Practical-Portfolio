@@ -97,7 +97,7 @@ FocusMate was developed as a collaborative product-design concept addressing dis
 The proposed system combines mobile application features, computer vision, natural language processing, machine learning, personalised recommendations, and an optional LLM-based study assistant. The activity involved identifying user needs, collaborative brainstorming, system design, and consideration of privacy, accessibility, affordability, and technical feasibility.
 
 <p align="center">
-  <img src="Lab%20Sheet%202/ScreenShots/FocusMate%System%Architecture%Infographic.png" alt="FocusMate proposed system overview" width="720">
+  <img src="Lab%20Sheet%202/ScreenShots/FocusMate System Architecture Infographic.png" alt="FocusMate proposed system overview" width="720">
 </p>
 
 An important design consideration was that eye movement and application usage cannot independently establish a student's level of understanding or mental concentration.
@@ -195,9 +195,6 @@ The original pipeline was compared with alternative generation approaches using 
 | Mean factual correctness | 64.58% | 100.00% |
 | Mean response time | 1.66 s | 1.53 s |
 
-<p align="center">
-  <img src="Lab%20Sheet%205/results/figures/03_rag_approach_comparison.png" alt="Comparison of original and structured RAG approaches" width="720">
-</p>
 
 The original pipeline was retained because the alternative generation approaches did not consistently improve aggregate development results.
 
